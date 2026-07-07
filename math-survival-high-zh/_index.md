@@ -1,0 +1,17 @@
+# math-survival-high-zh
+
+- Ch 0: [## 为什么写这本书](ch0.md) (3252 bytes)
+- Ch 1: [Chapter 1: 先问"这是一道什么题"](ch1.md) (1539 bytes)
+- Ch 2: [Chapter 2: 条件与结论的分离](ch2.md) (466 bytes)
+- Ch 3: [Chapter 3: 从穷举到猜想——数学家的工作方式](ch3.md) (1835 bytes)
+- Ch 4: [Chapter 4: 为什么高中数学的定义变严格了](ch4.md) (717 bytes)
+- Ch 5: [Chapter 5: 定义的四种用法](ch5.md) (5672 bytes)
+- Ch 6: [Chapter 6: 同一道题的多种解法](ch6.md) (1994 bytes)
+- Ch 7: [Chapter 7: 换一种表达，换一种理解](ch7.md) (700 bytes)
+- Ch 8: [Chapter 8：参数与特殊化](ch8.md) (5555 bytes)
+- Ch 9: [Chapter 9：函数思维与性质的代数刻画](ch9.md) (2038 bytes)
+- Ch 10: [Chapter 10：逆向思维与分析法](ch10.md) (1494 bytes)
+- Ch 11: [Chapter 11：反例的力量](ch11.md) (1004 bytes)
+- Ch 12: [Chapter 12：数学归纳法](ch12.md) (1484 bytes)
+- Ch 13: [Chapter 13：直接证明 vs 反证法](ch13.md) (3491 bytes)
+- Ch 14: [Chapter 14：对称性、简洁与高中数学的全局观](ch14.md) (1835 bytes)

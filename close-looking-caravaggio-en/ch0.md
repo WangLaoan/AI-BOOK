@@ -1,0 +1,23 @@
+There is a particular jolt that a Caravaggio can give you, and most people who have felt it cannot say why. You come around a corner in a Roman church, drop a coin into a metal box, and a painting leaps out of the dark: a tax collector with his hand frozen over his coins, a shaft of light picking him out of a shadowed room as a stranger points at him from the doorway. Or you are scrolling on a screen late at night and stop, without deciding to, on a young man holding out a severed head at arm's length, the head wearing a face of such ruin that you feel you have intruded on something private. The picture has reached into you and closed its fist before you have had a single thought. This book is about what just happened, and how to make it happen again, on purpose, with your eyes open.
+
+
+Michelangelo Merisi da Caravaggio painted for only about two decades. He brawled, he killed a man, he fled with a death sentence over his head, and he died at thirty-eight on a beach chasing a pardon that arrived too late. He left perhaps four or five dozen paintings. And he changed how the West sees. He took the even, flattering daylight of Renaissance painting and replaced it with a single hard beam out of total blackness, aimed like a searchlight. He stopped time on the one decisive instant, the half-second of a recognition or a blade going in. He threw out the marble ideal and painted real, unlovely, mortal people: street faces, dirty feet, a drowned woman for the Virgin, his own battered face on a slain giant. The result was scandalous in his own day and electrifying ever since. This book teaches you to see all of it.
+
+
+It is not an art-history survey, and not a biography that recites a violent life and lists the works. It is not a catalogue of dates and dimensions, and it is emphatically not a picture book: it contains no images at all. Instead, each chapter takes one painting (or a small cluster, or a pair of versions of the same subject) and walks you through really *looking* at it, on your own screen or in front of the real thing. Every chapter points you to a free, authoritative, high-resolution image you can open right now and zoom into, and tells you, for the works that still hang in the churches they were painted for, how the light actually works when you stand there. You bring the picture; the book teaches the looking.
+
+
+Three things run the length of the book and are worth naming before you begin. The first is **the eye**: a handful of signature moves, named early on small, low-stakes pictures of a boy and a lizard and a card cheat, then exercised and deepened until, by the end, you can recognize and read a Caravaggio unaided. The second is **the life**, which here is unusually present in the work: the paintings grow darker and faster and more haunted as the man's troubles close in, and we let that in, but only ever when it changes what you see on the canvas. The third is **what you would miss**: the signature hidden in a pool of painted blood, the self-portrait you walked past, the light built for one exact chapel wall, the difference between two versions a careless eye blurs into one. That last point is this book's discipline and its conscience. Caravaggio repeated subjects and was endlessly copied, so the surest way to go wrong is to describe one picture using a detail that is really true of another. Every visual claim in these pages was checked against the actual painting named, and where we could not be certain, we tell you to look for yourself rather than pretend.
+
+
+You need no background in art history. Every term is explained in plain words the first time it appears. Read the chapters in order if you can, because the eye is trained cumulatively, but each is self-contained enough to stand alone if a particular painting is what brought you here. Take one at a sitting, with the image open beside you. The looking prompts at the end of each chapter are not a quiz; they are openings for a conversation in front of the work, and your Socratopia companion will use them to guide you deeper.
+
+
+The painter wanted to be looked at in a certain way: closely, in the dark, with your whole attention, close enough to be splashed. This is the homework that lets you look the way he wanted. Drop the coin. Watch it leap out of the black.
+
+
+---
+
+© Socratopia — socratopia.appNext →Boy Bitten by a Lizard•*Talking through what you just read helps it stick. Want to continue?
+
+Download FreeSocratopia · No reading required · No language barrier

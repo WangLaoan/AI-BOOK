@@ -1,0 +1,16 @@
+# ielts-speaking-zh
+
+- Ch 0: [你大概有过这样一刻：考官问 *Do you like your hometown?*，你脑子里明明有一堆想说的，可嘴上只蹦出一句 *Yes, I like it.*，然后是一片安静。那两秒的安静，就是分数在往下掉。](ch0.md) (3590 bytes)
+- Ch 1: [Chapter 1: 雅思口语为什么"开口就卡、只会 yes/no"](ch1.md) (24221 bytes)
+- Ch 2: [Chapter 2: 四项评分讲清——FC / LR / GRA / Pronunciation](ch2.md) (22885 bytes)
+- Ch 3: [Chapter 3: Part 1——答题 + 延展（短问也要有内容）](ch3.md) (23462 bytes)
+- Ch 4: [Chapter 4: Part 2——话题卡串讲法 + 一分钟提纲](ch4.md) (23443 bytes)
+- Ch 5: [Chapter 5: Part 3——抽象讨论：观点 + 论证 + 让步](ch5.md) (19883 bytes)
+- Ch 6: [Chapter 6: 流利与连贯（FC）——不卡顿的真办法](ch6.md) (21111 bytes)
+- Ch 7: [Chapter 7: 话题语言——高频话题词块库 + 地道表达](ch7.md) (24638 bytes)
+- Ch 8: [Chapter 8: 去中式直译——别先想中文再翻译](ch8.md) (27639 bytes)
+- Ch 9: [Chapter 9: 发音的"可文本教"部分 + 自录自评协议](ch9.md) (25699 bytes)
+- Ch 10: [Chapter 10: 临场——心态、听不懂怎么办、避免背答案](ch10.md) (25246 bytes)
+- Ch 11: [Chapter 11: 走一遍完整口语](ch11.md) (25348 bytes)
+- Ch 12: [Chapter 12: 口语"中式病"门诊](ch12.md) (19580 bytes)
+- Ch 13: [Chapter 13: 自检与持续提升](ch13.md) (24804 bytes)

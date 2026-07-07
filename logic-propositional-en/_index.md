@@ -1,0 +1,18 @@
+# logic-propositional-en
+
+- Ch 0: [Volume I of *The Shape of Reason* gave you an X-ray for arguments. You learned to look past what an argument *says* and see the *shape* beneath it, the form that decides whether a conclusion truly follows, and you learned the spine that runs through all of logic: validity is about form, not about whether the premises happen to be true. But Volume I ended on an honest confession. Its logic of *categories*, the logic of "all," "some," and "no," could certify "All humans are mortal; Socrates is human; so Socrates is mortal," yet stood mute before a humbler argument: "If it rained, the ground is wet; the ground is not wet; so it did not rain." That argument is airtight, and you feel it. But its force lives not in any category; it lives in a small, ferocious word, *if*.](ch0.md) (5076 bytes)
+- Ch 1: [Chapter 1: The Argument the Syllogism Couldn't Touch](ch1.md) (18975 bytes)
+- Ch 2: [Chapter 2: Atoms and Molecules — Statements That Combine](ch2.md) (6977 bytes)
+- Ch 3: [Chapter 3: Truth-Functionality — When the Whole Is Fixed by the Parts](ch3.md) (14186 bytes)
+- Ch 4: [Chapter 4: The Five Tables — Building the Connectives Row by Row](ch4.md) (3101 bytes)
+- Ch 5: [Chapter 5: The Strange Honesty of "If" — The Material Conditional](ch5.md) (16062 bytes)
+- Ch 6: [Chapter 6: Saying It in Symbols I — And, Or, Not, and the Traps](ch6.md) (3559 bytes)
+- Ch 7: [Chapter 7: Saying It in Symbols II — Only If, Unless, Necessary and Sufficient](ch7.md) (6159 bytes)
+- Ch 8: [Chapter 8: The Complete Test — Validity by Truth Table](ch8.md) (15328 bytes)
+- Ch 9: [Chapter 9: Tautology, Contradiction, and the Two Surprises](ch9.md) (18269 bytes)
+- Ch 10: [Chapter 10: Same Table, Different Face — Logical Equivalence](ch10.md) (4538 bytes)
+- Ch 11: [Chapter 11: Deriving, Not Checking — Natural Deduction Begins](ch11.md) (13923 bytes)
+- Ch 12: [Chapter 12: The Tricky Rules — Disjunction, Negation, and Explosion](ch12.md) (15966 bytes)
+- Ch 13: [Chapter 13: Reasoning Under Assumption — Conditional Proof](ch13.md) (12768 bytes)
+- Ch 14: [Chapter 14: The Power of Contradiction — Reductio, DNE, and Strategy](ch14.md) (13325 bytes)
+- Ch 15: [Chapter 15: The Atom It Cannot Open — and the Door to Volume III](ch15.md) (19695 bytes)

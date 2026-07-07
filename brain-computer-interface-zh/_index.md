@@ -1,0 +1,16 @@
+# brain-computer-interface-zh
+
+- Ch 0: [## 给读者的话](ch0.md) (3440 bytes)
+- Ch 1: [Chapter 1: 意念控制，科幻还是现实？](ch1.md) (19536 bytes)
+- Ch 2: [Chapter 2: 大脑怎么用电信号“说话”：神经科学地基](ch2.md) (15984 bytes)
+- Ch 3: [Chapter 3: 读取与写入：两个方向，难度天差地别](ch3.md) (16085 bytes)
+- Ch 4: [Chapter 4: 侵入式：把电极放进/贴上大脑](ch4.md) (16796 bytes)
+- Ch 5: [Chapter 5: 非侵入式与血管内：不开颅的路](ch5.md) (15893 bytes)
+- Ch 6: [Chapter 6: 信号、瘢痕与带宽：工程的硬墙](ch6.md) (16115 bytes)
+- Ch 7: [Chapter 7: 运动恢复：让瘫痪者重新“动”](ch7.md) (14333 bytes)
+- Ch 8: [Chapter 8: 言语恢复：让失语者重新“说话”](ch8.md) (15332 bytes)
+- Ch 9: [Chapter 9: 写入侧：DBS、人工耳蜗、视觉假体与闭环](ch9.md) (17421 bytes)
+- Ch 10: [Chapter 10: 意念上传、增强与融合：给科幻愿景称重](ch10.md) (16792 bytes)
+- Ch 11: [Chapter 11: 伦理：隐私、自主、身份与谁掌控](ch11.md) (17485 bytes)
+- Ch 12: [Chapter 12: 谁来用、用得起吗：可及性、医疗 vs 消费、监管](ch12.md) (15885 bytes)
+- Ch 13: [Chapter 13: 把“意念上传”重新称重](ch13.md) (15317 bytes)

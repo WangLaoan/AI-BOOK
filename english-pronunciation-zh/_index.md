@@ -1,0 +1,18 @@
+# english-pronunciation-zh
+
+- Ch 0: [如果你单词背了上万、阅读也不吃力，却总在开口时被对方一句 "Sorry?" 问回来，这本书是为你写的。](ch0.md) (3991 bytes)
+- Ch 1: [Chapter 1: 为什么"单词会背却发不准、一开口就中式"](ch1.md) (22272 bytes)
+- Ch 2: [Chapter 2: 音标体系 IPA：发音的拼音](ch2.md) (17911 bytes)
+- Ch 3: [Chapter 3: 单元音 I：长短、松紧与音质](ch3.md) (29054 bytes)
+- Ch 4: [Chapter 4: 单元音 II：剩余单元音与中国学习者元音盲区](ch4.md) (24981 bytes)
+- Ch 5: [Chapter 5: 双元音：滑动的元音](ch5.md) (25741 bytes)
+- Ch 6: [Chapter 6: 辅音 I：清浊、部位与方式](ch6.md) (32445 bytes)
+- Ch 7: [Chapter 7: 辅音 II：中国学习者的辅音盲区（th / v-w / 词尾 / 连缀 / 成音节）](ch7.md) (40435 bytes)
+- Ch 8: [Chapter 8: 词尾 -ed 与 -s/-es：纸上可推的清浊规则](ch8.md) (27026 bytes)
+- Ch 9: [Chapter 9: 单词重音：英语的脉搏](ch9.md) (33941 bytes)
+- Ch 10: [Chapter 10: 弱读与 schwa：英语为什么"吞音"](ch10.md) (30105 bytes)
+- Ch 11: [Chapter 11: 连读、失爆与同化：词与词怎么连起来](ch11.md) (35165 bytes)
+- Ch 12: [Chapter 12: 句重音与节奏：stress-timed vs syllable-timed](ch12.md) (44617 bytes)
+- Ch 13: [Chapter 13: 语调：升降调与态度](ch13.md) (35715 bytes)
+- Ch 14: [Chapter 14: 中式口音总诊断：母语负迁移地图](ch14.md) (35611 bytes)
+- Ch 15: [Chapter 15: 自录自评协议与持续提升：没有真人也能纠音](ch15.md) (34344 bytes)

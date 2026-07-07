@@ -1,0 +1,17 @@
+# cet-writing-translation-zh
+
+- Ch 0: [如果你正在备考四六级，多半听过这样的"忠告"：作文背几套万能模板就行，翻译把每个中文词换成英文词就行。于是无数考生背下了 *With the development of society…*、*As is known to all…*、*Every coin has two sides…*，进了考场默写一遍；翻译时则照着中文一个字一个字地往外蹦英文单词。结果呢？作文写得满纸套话、空洞跑题，阅卷老师一眼看穿；翻译译得一身"中国味"，语序、时态、冠词处处别扭。写作与翻译是四六级仅有的两块**主观输出题**，最能拉开分数，偏偏是中国考生最吃亏的地方。](ch0.md) (4272 bytes)
+- Ch 1: [Chapter 1: 主观题的真相——模板能保底，拿不了高分](ch1.md) (33732 bytes)
+- Ch 2: [Chapter 2: 写作 I——审题与切题：别答非所问](ch2.md) (34774 bytes)
+- Ch 3: [Chapter 3: 写作 II——内容展开：把观点写得有料](ch3.md) (37926 bytes)
+- Ch 4: [Chapter 4: 写作 III——结构与连贯](ch4.md) (43158 bytes)
+- Ch 5: [Chapter 5: 写作 IV·语言准确与地道（提分的关键档）](ch5.md) (42338 bytes)
+- Ch 6: [Chapter 6: 写作五类常见题型与应对](ch6.md) (39315 bytes)
+- Ch 7: [Chapter 7: 翻译 I——汉译英为什么一翻就"中国味"](ch7.md) (34647 bytes)
+- Ch 8: [Chapter 8: 翻译 II：去直译四把刀：语序 · 词性 · 语态 · 拆并（重）](ch8.md) (36732 bytes)
+- Ch 9: [Chapter 9: 翻译 III——中文不给、英文必给：主语、衔接、时态、冠词与数（重）](ch9.md) (46453 bytes)
+- Ch 10: [Chapter 10: 翻译 IV——中国特色词与文化负载词](ch10.md) (7834 bytes)
+- Ch 11: [Chapter 11: 临场——时间、字数、卷面与检查](ch11.md) (33069 bytes)
+- Ch 12: [Chapter 12: 把一篇作文、一段翻译做完（综合）](ch12.md) (43547 bytes)
+- Ch 13: [Chapter 13: 写作与翻译"中式病"门诊](ch13.md) (42930 bytes)
+- Ch 14: [Chapter 14: 自检与持续提升——诚实地图](ch14.md) (36883 bytes)

@@ -1,0 +1,18 @@
+# accounting-foundations-en
+
+- Ch 0: [Accounting is the language of business, and almost everyone who needs it was taught it backwards: as a pile of debit-and-credit rules to memorize, with no idea *why*. They learned a grid ("debits on the left, credits on the right"), chanted it long enough to pass an exam, and came away believing accounting is arbitrary, joyless, and best left to specialists. That is a tragedy, because the truth is the opposite. Accounting is one of the most elegant ideas in the history of commerce: a single coherent system, built on one equation that can never go out of balance, in which every entry is the faithful record of a real economic event with a story you can follow. This book teaches it the right way round.](ch0.md) (3475 bytes)
+- Ch 1: [Chapter 1: The Idea That Runs Every Business's Books](ch1.md) (21006 bytes)
+- Ch 2: [Chapter 2: The Accounting Equation](ch2.md) (5948 bytes)
+- Ch 3: [Chapter 3: How Transactions Move the Equation](ch3.md) (7962 bytes)
+- Ch 4: [Chapter 4: Double-Entry: Debits, Credits, and Why They Work](ch4.md) (3152 bytes)
+- Ch 5: [Chapter 5: The Journal and the Ledger: Recording and Posting](ch5.md) (21255 bytes)
+- Ch 6: [Chapter 6: The Accounting Cycle and the Trial Balance — Meet Brightpath Tutoring](ch6.md) (28314 bytes)
+- Ch 7: [Chapter 7: Accrual Accounting — Revenue When Earned, Expense When Incurred](ch7.md) (26043 bytes)
+- Ch 8: [Chapter 8: Adjusting Entries I — Deferrals: Prepaids, Supplies, and Depreciation](ch8.md) (4268 bytes)
+- Ch 9: [Chapter 9: Adjusting Entries II — Unearned Revenue, Accruals, and the Adjusted Trial Balance](ch9.md) (6047 bytes)
+- Ch 10: [Chapter 10: Building the Income Statement](ch10.md) (7385 bytes)
+- Ch 11: [Chapter 11: The Statement of Retained Earnings and the Balance Sheet](ch11.md) (2211 bytes)
+- Ch 12: [Chapter 12: The Cash-Flow Statement — Why Profit Is Not Cash, Resolved](ch12.md) (24736 bytes)
+- Ch 13: [Chapter 13: How the Three Statements Articulate](ch13.md) (4665 bytes)
+- Ch 14: [Chapter 14: Closing the Books — Closing Entries and the Post-Closing Trial Balance](ch14.md) (8813 bytes)
+- Ch 15: [Chapter 15: You Can Read the Books Now — and What's Next](ch15.md) (21287 bytes)

@@ -1,0 +1,18 @@
+# english-reading-zh
+
+- Ch 0: [如果你曾经对着一篇英文文章发愣，明明没几个生词，却读得又慢又累，读完还说不清作者到底想讲什么，这本书就是为你写的。](ch0.md) (4066 bytes)
+- Ch 1: [Chapter 1: 为什么"单词都认识，英文还是读得慢、读不懂"](ch1.md) (19852 bytes)
+- Ch 2: [Chapter 2: 摆脱脑内翻译与逐字阅读](ch2.md) (32899 bytes)
+- Ch 3: [Chapter 3: 拆长难句：再长的句子也有骨架](ch3.md) (45376 bytes)
+- Ch 4: [Chapter 4: 上下文猜词与指代回溯](ch4.md) (42481 bytes)
+- Ch 5: [Chapter 5: 跟逻辑：英文靠连接词把意思焊起来](ch5.md) (29524 bytes)
+- Ch 6: [Chapter 6: 段落与篇章的搭建](ch6.md) (29528 bytes)
+- Ch 7: [Chapter 7: 作者的立场与语气](ch7.md) (38560 bytes)
+- Ch 8: [Chapter 8: 言外之意与推断](ch8.md) (32160 bytes)
+- Ch 9: [Chapter 9: 泛读与速读：读得快、读得多](ch9.md) (29953 bytes)
+- Ch 10: [Chapter 10: 文体与体裁：不同的文章不同的读法](ch10.md) (36672 bytes)
+- Ch 11: [Chapter 11: 词块与搭配的阅读识别](ch11.md) (29389 bytes)
+- Ch 12: [Chapter 12: 把一篇读透 + 一组读快](ch12.md) (42921 bytes)
+- Ch 13: [Chapter 13: "中式读法"门诊](ch13.md) (36937 bytes)
+- Ch 14: [Chapter 14: 怎么做泛读、靠阅读量持续提升](ch14.md) (44642 bytes)
+- Ch 15: [Chapter 15: 自检与综合](ch15.md) (33016 bytes)

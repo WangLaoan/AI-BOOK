@@ -1,0 +1,16 @@
+# english-zero-50plus-sentences-zh
+
+- Ch 0: [如果你翻开这本书，多半是因为：你五十岁上下、或者更年长，已经跟着卷一认识了英文字母、能把一个个简单的词大致读出来了，现在想再往前走一步——**把一个个认识的词，连成一句能说出口的话**。](ch0.md) (3562 bytes)
+- Ch 1: [Chapter 1: 从会读到会说一句话](ch1.md) (12904 bytes)
+- Ch 2: [Chapter 2: 最有用的一批词：你、我、他和"是"](ch2.md) (12511 bytes)
+- Ch 3: [Chapter 3: 第一种句子：A 是 B（be 句）](ch3.md) (10518 bytes)
+- Ch 4: [Chapter 4: 第二种句子：我做某事（主谓宾）](ch4.md) (12006 bytes)
+- Ch 5: [Chapter 5: 他做某事：第三人称要加 -s](ch5.md) (12206 bytes)
+- Ch 6: [Chapter 6: 说"不"：否定句](ch6.md) (11284 bytes)
+- Ch 7: [Chapter 7: 问问题：是不是？做不做？](ch7.md) (10951 bytes)
+- Ch 8: [Chapter 8: 一个和两个：名词的单复数](ch8.md) (12253 bytes)
+- Ch 9: [Chapter 9: 中文没有的小词：a / an / the（冠词初步）](ch9.md) (10004 bytes)
+- Ch 10: [Chapter 10: 词的顺序：英文把话摆在哪](ch10.md) (10303 bytes)
+- Ch 11: [Chapter 11: 在哪：in / on / at 说地点](ch11.md) (10394 bytes)
+- Ch 12: [Chapter 12: 把骨架用起来：说说你自己](ch12.md) (11148 bytes)
+- Ch 13: [Chapter 13: 收个尾：你已经能说成句了](ch13.md) (10571 bytes)

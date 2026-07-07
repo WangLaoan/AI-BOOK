@@ -1,0 +1,18 @@
+# motivation-en
+
+- Ch 0: [This is a book about motivation that is honest about what the science actually says.](ch0.md) (7522 bytes)
+- Ch 1: [Chapter 1: The Soma Puzzle](ch1.md) (69329 bytes)
+- Ch 2: [Chapter 2: Wanting vs. Liking — The Most Important Distinction in Motivation Science](ch2.md) (73057 bytes)
+- Ch 3: [Chapter 3: Two Systems — Approach and Avoidance](ch3.md) (90853 bytes)
+- Ch 4: [Chapter 4: Why Motivation Is Not Willpower](ch4.md) (102037 bytes)
+- Ch 5: [Chapter 5: Autonomy — Why Control Kills](ch5.md) (115915 bytes)
+- Ch 6: [Chapter 6: Competence and Flow](ch6.md) (129644 bytes)
+- Ch 7: [Chapter 7: Relatedness — The Forgotten Leg](ch7.md) (127666 bytes)
+- Ch 8: [Chapter 8: The Overjustification Trap — When Rewards Backfire](ch8.md) (96909 bytes)
+- Ch 9: [Chapter 9: Burnout](ch9.md) (89126 bytes)
+- Ch 10: [Chapter 10: Anhedonia and the Depressed Brain](ch10.md) (89530 bytes)
+- Ch 11: [Chapter 11: Designing for Intrinsic Motivation](ch11.md) (103390 bytes)
+- Ch 12: [Chapter 12: Goal Setting Without the Cult](ch12.md) (80465 bytes)
+- Ch 13: [Chapter 13: Mindset, Grit, Identity — Calibrated](ch13.md) (62685 bytes)
+- Ch 14: [Chapter 14: The Motivated Life — A Synthesis](ch14.md) (77706 bytes)
+- Ch 15: [Glossary](ch15.md) (18575 bytes)

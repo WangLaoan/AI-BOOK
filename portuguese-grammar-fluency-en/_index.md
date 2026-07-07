@@ -1,0 +1,18 @@
+# portuguese-grammar-fluency-en
+
+- Ch 0: [There is a moment every serious learner of Portuguese reaches and few cross. You have stopped translating in your head. You order coffee, argue about football, tell a story in the past tense with the right aspect, and place your pronouns where they belong. Your Portuguese is *correct*. And yet, somewhere in the first thirty seconds, the person you are talking to knows you are not from here. Nothing you said was wrong. Something was simply not Portuguese.](ch0.md) (4639 bytes)
+- Ch 1: [Chapter 1: From Correct to Native-Sounding](ch1.md) (22400 bytes)
+- Ch 2: [Chapter 2: The Present Subjunctive — What It Is and How to Form It](ch2.md) (28453 bytes)
+- Ch 3: [Chapter 3: The Present Subjunctive — When It Is (and Isn't) Required](ch3.md) (32904 bytes)
+- Ch 4: [Chapter 4: The Future Subjunctive, the Structure Only Portuguese Kept](ch4.md) (36619 bytes)
+- Ch 5: [Chapter 5: The Imperfect, Pluperfect, and Compound Subjunctives](ch5.md) (25177 bytes)
+- Ch 6: [Chapter 6: The se-Conditionals (the Three Types)](ch6.md) (29027 bytes)
+- Ch 7: [Chapter 7: The Sequence of Tenses (concordância dos tempos)](ch7.md) (27653 bytes)
+- Ch 8: [Chapter 8: The Passive, the se-Alternatives, and the Causatives](ch8.md) (29100 bytes)
+- Ch 9: [Chapter 9: Reported (Indirect) Speech](ch9.md) (31630 bytes)
+- Ch 10: [Chapter 10: Concession](ch10.md) (34556 bytes)
+- Ch 11: [Chapter 11: Nuance Connectors and Discourse](ch11.md) (27827 bytes)
+- Ch 12: [Chapter 12: Register and the Brazilian/European World](ch12.md) (35338 bytes)
+- Ch 13: [Chapter 13: Foregrounding — the Cleft and the Brazilian é que](ch13.md) (27716 bytes)
+- Ch 14: [Chapter 14: Putting It Together](ch14.md) (35426 bytes)
+- Ch 15: [Chapter 15: B2 Self-Check and Where Portuguese Goes Next](ch15.md) (34052 bytes)

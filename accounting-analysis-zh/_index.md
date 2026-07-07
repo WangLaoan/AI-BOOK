@@ -1,0 +1,18 @@
+# accounting-analysis-zh
+
+- Ch 0: [利润表上写着创纪录的盈利，现金流量表上却在失血。两张表出自同一家公司、同一个年度。哪一张在说真话？](ch0.md) (4797 bytes)
+- Ch 1: [Chapter 1: 数字会说谎](ch1.md) (16002 bytes)
+- Ch 2: [Chapter 2: 比率的艺术](ch2.md) (20009 bytes)
+- Ch 3: [Chapter 3: 还得起短债吗——流动性](ch3.md) (2921 bytes)
+- Ch 4: [Chapter 4: 扛得住长债吗——偿债与杠杆](ch4.md) (3865 bytes)
+- Ch 5: [Chapter 5: 赚钱赚得好不好——盈利能力](ch5.md) (3847 bytes)
+- Ch 6: [Chapter 6: ROE 的解剖刀——杜邦分解](ch6.md) (2207 bytes)
+- Ch 7: [Chapter 7: 钱转得快不快——营运效率与现金循环周期](ch7.md) (3420 bytes)
+- Ch 8: [Chapter 8: 利润是观点，现金是事实——盈余质量（上）](ch8.md) (3957 bytes)
+- Ch 9: [Chapter 9: 哪些利润不算数——盈余质量（下）](ch9.md) (35395 bytes)
+- Ch 10: [Chapter 10: 报表是怎样被打扮的——盈余管理手法与红旗](ch10.md) (40936 bytes)
+- Ch 11: [Chapter 11: 中国市场的招牌红旗与两把尺子](ch11.md) (17377 bytes)
+- Ch 12: [Chapter 12: 已经坐实的假账——康美、康得新、獐子岛](ch12.md) (35290 bytes)
+- Ch 13: [Chapter 13: 存续的造假者与全球对照——瑞幸、安然](ch13.md) (37047 bytes)
+- Ch 14: [Chapter 14: 报表之外——MD&#x26;A、附注与审计报告](ch14.md) (49940 bytes)
+- Ch 15: [Chapter 15: 拷问一份年报——压轴综合分析与三部曲收官](ch15.md) (6269 bytes)

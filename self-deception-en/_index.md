@@ -1,0 +1,17 @@
+# self-deception-en
+
+- Ch 0: [This book is about a peculiar fact: the brain you use to think with is also the brain that constructs sincere stories about why you do what you do, and the stories are not always — perhaps not often — accurate accounts of what is actually happening. The system that produces the stories is not a defect; it is what the brain is for, in a specific sense the book will develop. But its outputs cost us, on the questions that matter most, in ways the standard self-help framing of "be more careful" or "think more clearly" cannot fix.](ch0.md) (9936 bytes)
+- Ch 1: [Chapter 1: The Brain That Tells You Stories](ch1.md) (53734 bytes)
+- Ch 2: [Chapter 2: Why Self-Deception Evolved](ch2.md) (67327 bytes)
+- Ch 3: [Chapter 3: The Dissonance Engine and the Self-Serving Stories](ch3.md) (105298 bytes)
+- Ch 4: [Chapter 4: The Bias Blind Spot — Pronin's Recursive Trap](ch4.md) (72327 bytes)
+- Ch 5: [Chapter 5: Confirmation Bias and the Algorithm Within](ch5.md) (76881 bytes)
+- Ch 6: [Chapter 6: Motivated Reasoning and the Smart-People Problem](ch6.md) (92330 bytes)
+- Ch 7: [Chapter 7: Group Identity and Tribal Truth](ch7.md) (96481 bytes)
+- Ch 8: [Chapter 8: The Limits of Awareness and Effort](ch8.md) (96353 bytes)
+- Ch 9: [Chapter 9: The Limits of Reason — Mercier &#x26; Sperber](ch9.md) (106848 bytes)
+- Ch 10: [Chapter 10: Structural Honesty — Predictions, Pre-mortems, Pre-commitments](ch10.md) (83621 bytes)
+- Ch 11: [Chapter 11: Epistemic Friends](ch11.md) (107324 bytes)
+- Ch 12: [Chapter 12: The Practice — and a Society That Lets You See](ch12.md) (112484 bytes)
+- Ch 13: [Coda: What This Book Is Not](ch13.md) (14432 bytes)
+- Ch 14: [Further Reading](ch14.md) (12250 bytes)

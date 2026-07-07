@@ -1,0 +1,15 @@
+# kaoyan-english-writing-zh
+
+- Ch 0: [你大概背过几套"万能模板"。开头一句 `With the development of society, more and more people...`，中间 `Every coin has two sides`，结尾 `Let us join hands to build a better future`。你以为把这些填满，分就稳了。可真到考场，图画作文看半天不知道画的是什么意思，图表作文盯着一堆数字不知从哪写起，小作文把中文书信的客套照搬进英文——写完自我感觉不错，分数却总在及格线附近徘徊。](ch0.md) (3599 bytes)
+- Ch 1: [Chapter 1: 考研写作的真相：模板能保底、拿不了高分](ch1.md) (35056 bytes)
+- Ch 2: [Chapter 2: 小作文 I：应用文的格式、语域与目的](ch2.md) (34971 bytes)
+- Ch 3: [Chapter 3: 小作文 II：各类应用文的结构与措辞](ch3.md) (50650 bytes)
+- Ch 4: [Chapter 4: 大作文通用 I：审题与立意](ch4.md) (43580 bytes)
+- Ch 5: [Chapter 5: 大作文通用 II：结构、内容展开与语言](ch5.md) (44477 bytes)
+- Ch 6: [Chapter 6: 英语一大作文 I：图画/漫画作文——从图画到寓意](ch6.md) (43915 bytes)
+- Ch 7: [Chapter 7: 英语一大作文 II：图画作文的论证与结构](ch7.md) (44816 bytes)
+- Ch 8: [Chapter 8: 英语二大作文：图表作文——数据的描述语言与分析](ch8.md) (54144 bytes)
+- Ch 9: [Chapter 9: 临场：时间、字数、卷面与检查](ch9.md) (31225 bytes)
+- Ch 10: [Chapter 10: 把两篇写完](ch10.md) (47024 bytes)
+- Ch 11: [Chapter 11: 写作"套路病/中式病"门诊](ch11.md) (37289 bytes)
+- Ch 12: [Chapter 12: 自检与持续提升](ch12.md) (41169 bytes)

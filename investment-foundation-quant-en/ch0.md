@@ -1,0 +1,20 @@
+Quantitative Methods is the smallest-looking topic on the CFA® Program Level I exam and quietly the most decisive. It is a modest slice by official weight, yet its two engines, the time value of money and statistical inference, run underneath almost everything else in the curriculum. A bond is a discounted stream of dollars; a stock can be a discounted stream of dividends; a project lives or dies on its net present value; and every claim that a fund "outperformed," that two assets are "correlated," or that an estimate is "reliable" is a statement in the language of statistics. Points lost here are not lost once. They are lost everywhere these tools reappear, which is nearly everywhere.
+
+
+Candidates lose those points in two distinct ways, and this book is built to fix both. The first is plugging into a formula they do not understand, and so missing when an exam dresses a familiar problem in unfamiliar clothes. The second is the small computational slip: the off-by-one annuity, the wrong variance denominator, the stated rate mistaken for the effective one. The pedagogical bet of this volume is that these two failures are linked, and that understanding is the source of accuracy, not its opposite. A candidate who can see *why* a formula has its shape rarely makes the slip, because the picture in their head will not allow it.
+
+
+So this book teaches the durable mathematical core, discounting and compounding, return measurement, descriptive statistics, probability and distributions, sampling and estimation, hypothesis testing, and an introduction to regression, by building every formula from a concrete situation you can feel, working it correctly end to end, and only then generalizing it. Three threads run throughout: *a dollar moved through time* (the discounting engine under all valuation), *from one sample to a claim about the world* (the inference spine of all of statistics), and *the model is a map, not the territory* (the honesty to use every tool fully while knowing where it breaks). Master the threads and the formulas become their vocabulary rather than a list to memorize.
+
+
+**A word on how to use this book.** It is a study *companion*, designed to be used alongside the official, current CFA Institute curriculum and a timed question bank, not as a stand-alone cram. It teaches the enduring concepts so they genuinely click and stick; the official materials own the year-specific specifics, the exact current modules and notation, the current topic weights, the approved-calculator workflow, and full timed mock exams, and wherever a year-variable detail appears here it is marked "as of" its date and flagged for confirmation against the official source. This book is **not affiliated with, endorsed by, or sponsored by CFA Institute**; CFA® and CFA Institute are registered marks of CFA Institute, used here only to describe the exam this companion is aligned to. No part of the official curriculum, its learning modules, or its Learning Outcome Statements is reproduced; the mathematics taught here is public-domain mathematics, and all explanations, scenarios, and worked problems are original.
+
+
+This is the calculation volume of *The Investment Analyst's Foundation*, the quantitative engine that the later volumes, on financial statement analysis, equity, fixed income, and portfolio management, lean on. Read it with a pencil in hand. Work every example before reading its solution; attempt every exercise before looking. The understanding lives in your hand, not your eye. Do that, and you will finish able to set up and interpret a quantitative problem cold, which is exactly what the exam, and the profession, reward.
+
+
+---
+
+© Socratopia — socratopia.appNext →Why Quantitative Methods Decides the Whole Exam•*Talking through what you just read helps it stick. Want to continue?
+
+Download FreeSocratopia · No reading required · No language barrier

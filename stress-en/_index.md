@@ -1,0 +1,16 @@
+# stress-en
+
+- Ch 0: [Most books about stress end up doing one of three things: they sell you techniques (meditate, breathe, journal, take this supplement), they catastrophize the dangers (stress is killing you, every modern disease is a stress disease), or they evangelize a single solution (mindfulness will save you, exercise is everything, this one weird trick).](ch0.md) (8542 bytes)
+- Ch 1: [Chapter 1: The Lion and the Email](ch1.md) (36402 bytes)
+- Ch 2: [Chapter 2: Two Systems — Fast and Slow](ch2.md) (48854 bytes)
+- Ch 3: [Chapter 3: What Cortisol Actually Does](ch3.md) (53242 bytes)
+- Ch 4: [Chapter 4: The Brain's Threat Detector](ch4.md) (53062 bytes)
+- Ch 5: [Chapter 5: Allostatic Load — The Wear and Tear](ch5.md) (61997 bytes)
+- Ch 6: [Chapter 6: The Body Pays — Heart, Metabolism, Immunity](ch6.md) (57584 bytes)
+- Ch 7: [Chapter 7: The Mind Pays — Anxiety, Depression, the Hippocampus](ch7.md) (61651 bytes)
+- Ch 8: [Chapter 8: Control — Why Captains Live Longer Than Crew](ch8.md) (68079 bytes)
+- Ch 9: [Chapter 9: Connection — Loneliness Is a Killer](ch9.md) (63391 bytes)
+- Ch 10: [Chapter 10: Meaning — Frankl's Lesson from Auschwitz](ch10.md) (123223 bytes)
+- Ch 11: [Chapter 12: Exercise — The Closest Thing to a Stress Vaccine](ch11.md) (59606 bytes)
+- Ch 12: [Chapter 13: Practices — Honest Evaluation of What Helps](ch12.md) (67955 bytes)
+- Ch 13: [Chapter 14: Building a Stress-Resilient Life — and a Stress-Aware Society](ch13.md) (73455 bytes)

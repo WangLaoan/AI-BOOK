@@ -1,0 +1,16 @@
+# accounting-statements-en
+
+- Ch 0: [Most people who learn accounting come away able to recite that assets equal liabilities plus equity, and able, with effort, to build a balance sheet. Far fewer come away able to *read* one: to look at a real company's financial statements and see not just what the numbers are, but what decisions produced them, and where an honest person could have decided otherwise. This book is about that second skill.](ch0.md) (3985 bytes)
+- Ch 1: [Chapter 1: The Statements Are Choices, Not Just Facts](ch1.md) (6092 bytes)
+- Ch 2: [Chapter 2: Revenue I — The Five-Step Model](ch2.md) (9138 bytes)
+- Ch 4: [Chapter 4: Inventory and Cost of Goods Sold](ch4.md) (2776 bytes)
+- Ch 5: [Chapter 5: Long-Lived Assets I — Capitalize, Expense, and Depreciation](ch5.md) (5530 bytes)
+- Ch 6: [Chapter 6: Long-Lived Assets II — Impairment, Intangibles, R&#x26;D, and Goodwill](ch6.md) (23406 bytes)
+- Ch 7: [Chapter 7: Receivables and the Allowance for Doubtful Accounts](ch7.md) (3657 bytes)
+- Ch 8: [Chapter 8: Payables, Accruals, Deferred Revenue, and Working Capital](ch8.md) (7547 bytes)
+- Ch 9: [Chapter 9: Liabilities, Bonds, and the Time Value of Money](ch9.md) (18694 bytes)
+- Ch 10: [Chapter 10: Leases — The Headline Divergence](ch10.md) (3228 bytes)
+- Ch 11: [Chapter 11: Equity, Retained Earnings, and Comprehensive Income](ch11.md) (941 bytes)
+- Ch 12: [Chapter 12: The Cash-Flow Statement I — The Operating Section](ch12.md) (2916 bytes)
+- Ch 13: [Chapter 13: The Cash-Flow Statement II — Investing, Financing, and Free Cash Flow](ch13.md) (2696 bytes)
+- Ch 14: [Chapter 14: How It All Ties Together — Articulation, the Notes, and Judgment](ch14.md) (22470 bytes)

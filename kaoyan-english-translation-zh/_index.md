@@ -1,0 +1,15 @@
+# kaoyan-english-translation-zh
+
+- Ch 0: [如果你能把一句英语长难句大致拆开，却总在动笔翻译时卡住——译出来的中文"每个字都认识，连起来却不像人话"；如果你做新题型时，总是从头到尾把文章读懂了，临到连线排序还是凭印象在猜——那么这本书就是为你写的。](ch0.md) (4294 bytes)
+- Ch 1: [Chapter 1: 每个词都认识，译出来却不像人话](ch1.md) (24187 bytes)
+- Ch 2: [Chapter 2: 理解关：把长难句的意思吃准](ch2.md) (29195 bytes)
+- Ch 3: [Chapter 3: 去翻译腔 I：长定语从句的拆与重排](ch3.md) (34637 bytes)
+- Ch 4: [Chapter 4: 去翻译腔 II：被动、名词化、范畴词与名词链](ch4.md) (32432 bytes)
+- Ch 5: [Chapter 5: 去翻译腔 III：语序、逻辑词与断句](ch5.md) (31772 bytes)
+- Ch 6: [Chapter 6: 词义引申、熟词僻义与采分点意识](ch6.md) (40608 bytes)
+- Ch 7: [Chapter 7: 把一句、一段译完整](ch7.md) (43002 bytes)
+- Ch 8: [Chapter 8: 新题型 I——靠衔接线索定位，不是通读硬猜](ch8.md) (35186 bytes)
+- Ch 9: [Chapter 9: 新题型 II——三种题型的打法（英语一）与匹配题（英语二）](ch9.md) (39336 bytes)
+- Ch 10: [Chapter 10: 时间管理与做题顺序](ch10.md) (28889 bytes)
+- Ch 11: [Chapter 11: "翻译腔"与新题型门诊](ch11.md) (37201 bytes)
+- Ch 12: [Chapter 12: 自检与持续提升](ch12.md) (31809 bytes)

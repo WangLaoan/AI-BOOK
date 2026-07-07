@@ -1,0 +1,18 @@
+# management-middle-zh
+
+- Ch 1: [Chapter 1: 从"做事"到"让事被做"——中层位置的根本转变](ch1.md) (4273 bytes)
+- Ch 2: [Chapter 2: 你的四种接口——老板 / 下属 / 同侪 / 跨部门](ch2.md) (73068 bytes)
+- Ch 3: [Chapter 3: 中层的三种典型失败 + 现代实证管理学地图 + 中国组织异质性](ch3.md) (49535 bytes)
+- Ch 4: [Chapter 4: 激励你的团队](ch4.md) (84332 bytes)
+- Ch 5: [Chapter 5: 反馈的三个方向（向下 / 向上 / 接收）](ch5.md) (75634 bytes)
+- Ch 6: [Chapter 6: 团队决策——共识 / 拍板 / 委托的边界](ch6.md) (61884 bytes)
+- Ch 7: [Chapter 7: 双向翻译——把战略变成任务，把现实变成情报](ch7.md) (57456 bytes)
+- Ch 8: [Chapter 8: 冲突——你既是当事方也是裁判](ch8.md) (67858 bytes)
+- Ch 9: [Chapter 9: 团队建设、信任与心理安全](ch9.md) (55142 bytes)
+- Ch 10: [Chapter 10: 权力与影响——你现在有正式权力了](ch10.md) (59922 bytes)
+- Ch 11: [Chapter 11: 绩效管理——你是评估方，但你的信息不全](ch11.md) (59495 bytes)
+- Ch 12: [Chapter 12: 变革管理——你不是设计者，你是执行者](ch12.md) (54808 bytes)
+- Ch 13: [Chapter 13: 中西中层实践对照 I——反馈、绩效、敢于反对老板](ch13.md) (47019 bytes)
+- Ch 14: [Chapter 14: 中西中层实践对照 II——团队、横向协作、变革实施](ch14.md) (50502 bytes)
+- Ch 15: [Chapter 15: 第一次当经理的关键 90 天](ch15.md) (47707 bytes)
+- Ch 16: [Chapter 16: 中层的接口投资组合](ch16.md) (65603 bytes)

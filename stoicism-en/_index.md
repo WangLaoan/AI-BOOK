@@ -1,0 +1,18 @@
+# stoicism-en
+
+- Ch 0: [This is a book about Stoicism that begins with a contradiction. In the spring of 65 CE, the Roman senator Lucius Annaeus Seneca received an order from the emperor Nero to take his own life. He did so calmly, by all accounts — opening his veins, dictating to a scribe, comforting his wife, accepting the end with the equanimity he had spent decades writing about. The death scene was, by ancient standards, a notably composed one. It was also the death of a man who had spent much of his life accumulating one of Rome's largest fortunes, advising a tyrant, and writing about indifference to wealth and power while demonstrably preferring to retain both. Seneca's life and Seneca's writing did not match; the gap between them was, in his own time and ever since, the central question of his moral standing as a Stoic.](ch0.md) (11988 bytes)
+- Ch 1: [Chapter 1: The Slave, the Statesman, the Emperor, and the Teacher](ch1.md) (72344 bytes)
+- Ch 2: [Chapter 2: The Dichotomy of Control — Epictetus's Master Move](ch2.md) (56909 bytes)
+- Ch 3: [Chapter 3: Premeditatio Malorum — The Art of Pre-Living the Bad](ch3.md) (59591 bytes)
+- Ch 4: [Chapter 4: Voluntary Discomfort and the Body — Musonius's Embodied Stoicism](ch4.md) (71328 bytes)
+- Ch 5: [Chapter 5: Negative Visualization and Hedonic Adaptation](ch5.md) (76589 bytes)
+- Ch 6: [Chapter 6: The View From Above — Self-Distancing](ch6.md) (73783 bytes)
+- Ch 7: [Chapter 7: The Discipline of Assent — Logical Disputation](ch7.md) (85641 bytes)
+- Ch 8: [Chapter 8: Memento Mori — and the Modern Discomfort with Death](ch8.md) (90091 bytes)
+- Ch 9: [Chapter 9: When Stoicism Fails — Clinical Depression and Trauma](ch9.md) (93369 bytes)
+- Ch 10: [Chapter 10: Stoicism and Politics — Quietism's Trap](ch10.md) (91427 bytes)
+- Ch 11: [Chapter 11: The Marketing of Wisdom — Stoicism Becomes a Product](ch11.md) (100585 bytes)
+- Ch 12: [Chapter 12: Building Your Own Practice — Less Is More](ch12.md) (95579 bytes)
+- Ch 13: [Chapter 13: Stoicism in Relationship to Other Frameworks](ch13.md) (114442 bytes)
+- Ch 14: [Chapter 14: The Examined Life — A Closing](ch14.md) (47593 bytes)
+- Ch 15: [Appendices](ch15.md) (61646 bytes)

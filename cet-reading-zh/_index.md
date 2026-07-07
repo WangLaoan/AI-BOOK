@@ -1,0 +1,17 @@
+# cet-reading-zh
+
+- Ch 0: [你大概有过这样一次考试：阅读那几篇文章，单词几乎都认得，可你读得很慢，一句话回头看了三遍，时间到了还有两篇没做完；勉强做掉的题，对答案时又错了一半。你合上卷子，第一反应往往是:"我单词量还不够。"](ch0.md) (4118 bytes)
+- Ch 1: [Chapter 1: 为什么"单词都认识却做不完又错得多"](ch1.md) (24862 bytes)
+- Ch 2: [Chapter 2: 通用引擎 I：扫读、略读与定位](ch2.md) (28702 bytes)
+- Ch 3: [Chapter 3: 同义替换——正确答案的底层逻辑](ch3.md) (34814 bytes)
+- Ch 4: [Chapter 4: 拆长难句、抓主干：定位之后要读得准](ch4.md) (31968 bytes)
+- Ch 5: [Chapter 5: 五类干扰项（出题人怎么设陷阱）](ch5.md) (45412 bytes)
+- Ch 6: [Chapter 6: 上下文猜词与指代回溯：生词不用都查，代词必须找准它指谁](ch6.md) (34341 bytes)
+- Ch 7: [Chapter 7: 题型一·选词填空 banked cloze](ch7.md) (37530 bytes)
+- Ch 8: [Chapter 8: 题型二：长篇阅读 / 段落信息匹配](ch8.md) (34223 bytes)
+- Ch 9: [Chapter 9: 仔细阅读之细节题与词义题](ch9.md) (33627 bytes)
+- Ch 10: [Chapter 10: 题型三之主旨、态度与推断题](ch10.md) (40836 bytes)
+- Ch 11: [Chapter 11: 时间管理与做题顺序](ch11.md) (28624 bytes)
+- Ch 12: [Chapter 12: 题材图式与高频词块：用背景补阅读](ch12.md) (33336 bytes)
+- Ch 13: [Chapter 13: 把三种题型走完](ch13.md) (30207 bytes)
+- Ch 14: [Chapter 14: 自检、"中式读法"门诊与持续提升](ch14.md) (31226 bytes)

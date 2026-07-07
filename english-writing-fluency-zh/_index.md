@@ -1,0 +1,17 @@
+# english-writing-fluency-zh
+
+- Ch 0: [你能写出一个语法正确的英文句子，也能组织一个连贯的英文段落（卷一、卷二教你的本事）。可是一旦要写**整篇**文章，问题就来了：结构松散，没有明确的中心论点，段落各自为政，虎头蛇尾；论证空洞，堆了一堆例子却不分析，以偏概全，不会反驳；或者干脆套模板，背几个万能句式，结构看似有了，实质却没有，阅卷老师一眼看穿。](ch0.md) (4162 bytes)
+- Ch 1: [Chapter 1: 从段落到篇章：一篇文章怎么搭](ch1.md) (18696 bytes)
+- Ch 2: [Chapter 2: 篇章结构：引言-主体-结论](ch2.md) (22495 bytes)
+- Ch 3: [Chapter 3: thesis statement：全文的灵魂](ch3.md) (20241 bytes)
+- Ch 4: [Chapter 4: 议论文 I：论证的骨架与常见命题格局](ch4.md) (25752 bytes)
+- Ch 5: [Chapter 5: 议论文 II：论据与论证（堆例不如析理）](ch5.md) (21808 bytes)
+- Ch 6: [Chapter 6: 议论文 III：让步、反驳与逻辑谬误](ch6.md) (24966 bytes)
+- Ch 7: [Chapter 7: 应用文：邮件、书信、报告](ch7.md) (21803 bytes)
+- Ch 8: [Chapter 8: 考试写作范式 I：四六级与考研](ch8.md) (25025 bytes)
+- Ch 9: [Chapter 9: 考试写作范式 II：雅思 Task 1 &#x26; 2](ch9.md) (24637 bytes)
+- Ch 10: [Chapter 10: 考试写作范式 III：托福（现行 2026 新版）](ch10.md) (24562 bytes)
+- Ch 11: [Chapter 11: 文体与语域](ch11.md) (20788 bytes)
+- Ch 12: [Chapter 12: 修改与润色 revision：从初稿到终稿](ch12.md) (26489 bytes)
+- Ch 13: [Chapter 13: 把一篇写完](ch13.md) (25435 bytes)
+- Ch 14: [Chapter 14: B2→C1 自检、"问题作文"门诊与持续提升](ch14.md) (24591 bytes)

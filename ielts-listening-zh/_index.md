@@ -1,0 +1,17 @@
+# ielts-listening-zh
+
+- Ch 0: [你大概有过这样一刻：录音停了，题目要你填一个房间号，你脑子里一片空白；然后一看答案，那个房间号在录音里出现过两次，用的全是你认识的词。你甚至能把整句话默写出来，可它从耳机里流过去的时候，你一个音都没抓住。](ch0.md) (3882 bytes)
+- Ch 1: [Chapter 1: 为什么"每个词都认识、却一句没听出来"](ch1.md) (18343 bytes)
+- Ch 2: [Chapter 2: 解码 I：连读与失爆——词界怎么被焊掉](ch2.md) (18463 bytes)
+- Ch 3: [Chapter 3: 解码 II：弱读与缩读——虚词为什么"消失"](ch3.md) (19401 bytes)
+- Ch 4: [Chapter 4: 解码 III：同化、句重音与语调](ch4.md) (18638 bytes)
+- Ch 5: [Chapter 5: 雅思的多国口音：英、澳、新西兰、北美](ch5.md) (18572 bytes)
+- Ch 6: [Chapter 6: 应试核心 I：预读题目→预判](ch6.md) (17592 bytes)
+- Ch 7: [Chapter 7: 应试核心 II：同义替换 paraphrase](ch7.md) (17880 bytes)
+- Ch 8: [Chapter 8: 填空题的拼写与词数：听准还要写对](ch8.md) (18146 bytes)
+- Ch 9: [Chapter 9: 信号词、自我更正陷阱、数字与边听边记](ch9.md) (18220 bytes)
+- Ch 10: [Chapter 10: Part 2 的地图、平面图与图表题](ch10.md) (19622 bytes)
+- Ch 11: [Chapter 11: 四部分题型套路：Part 1 填表 · Part 3 学术讨论 · Part 4 讲座](ch11.md) (18998 bytes)
+- Ch 12: [Chapter 12: 临场、心态与"用录音自训练"协议](ch12.md) (20682 bytes)
+- Ch 13: [Chapter 13: 走一套听力题（transcript 全流程）](ch13.md) (9624 bytes)
+- Ch 14: [Chapter 14: 自检、"中式听音"门诊与持续提升](ch14.md) (20791 bytes)

@@ -1,0 +1,18 @@
+# junior-high-physics-zh
+
+- Ch 1: [Chapter 1: 物理就是问"为什么"](ch1.md) (19396 bytes)
+- Ch 2: [Chapter 2: 物理学家的 6 个思维动作](ch2.md) (22934 bytes)
+- Ch 3: [Chapter 3: 运动——东西怎么动](ch3.md) (3828 bytes)
+- Ch 4: [Chapter 4: 力——什么是力](ch4.md) (5339 bytes)
+- Ch 5: [Chapter 5: 能量——能量是什么](ch5.md) (3164 bytes)
+- Ch 6: [Chapter 6: 简单机械——用力的智慧](ch6.md) (2939 bytes)
+- Ch 7: [Chapter 7: 压强——为什么钉子要尖](ch7.md) (1929 bytes)
+- Ch 8: [Chapter 8: 浮力——为什么船能浮起来](ch8.md) (2831 bytes)
+- Ch 9: [Chapter 9: 温度与热——冰为什么会化](ch9.md) (3424 bytes)
+- Ch 10: [Chapter 10: 物态变化：水的三态](ch10.md) (18565 bytes)
+- Ch 11: [Chapter 11: 声音——为什么能传那么远](ch11.md) (18088 bytes)
+- Ch 12: [Chapter 12: 光——光怎么走](ch12.md) (20724 bytes)
+- Ch 13: [Chapter 13: 电——电是什么](ch13.md) (6140 bytes)
+- Ch 14: [Chapter 14: 磁与电磁——磁的奇迹](ch14.md) (21179 bytes)
+- Ch 15: [Chapter 15: 12 图景如何拼起来——物理是一个整体](ch15.md) (24727 bytes)
+- Ch 16: [Chapter 16: 物理思维一辈子用得上](ch16.md) (8181 bytes)

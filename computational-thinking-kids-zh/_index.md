@@ -1,0 +1,15 @@
+# computational-thinking-kids-zh
+
+- Ch 1: [Chapter 1: 让照办做个三明治](ch1.md) (9022 bytes)
+- Ch 2: [Chapter 2: 把事情说成一步一步](ch2.md) (7654 bytes)
+- Ch 3: [Chapter 3: 把大问题拆成小问题](ch3.md) (7560 bytes)
+- Ch 4: [Chapter 4: 找出藏在事情里的规律](ch4.md) (7655 bytes)
+- Ch 5: [Chapter 5: 偷懒的高招，重复](ch5.md) (7657 bytes)
+- Ch 6: [Chapter 6: 看情况办事，如果……就……](ch6.md) (7932 bytes)
+- Ch 7: [Chapter 7: 抓重点、扔细节](ch7.md) (7620 bytes)
+- Ch 8: [Chapter 8: 当一个 Bug 猎人](ch8.md) (8136 bytes)
+- Ch 9: [Chapter 9: 聪明地找东西](ch9.md) (7365 bytes)
+- Ch 10: [Chapter 10: 聪明地排队](ch10.md) (8077 bytes)
+- Ch 11: [Chapter 11: 一起做更快](ch11.md) (8888 bytes)
+- Ch 12: [Chapter 12: 给信息编个暗号](ch12.md) (7878 bytes)
+- Ch 13: [Chapter 13: 你已经会像计算机一样思考了](ch13.md) (11648 bytes)

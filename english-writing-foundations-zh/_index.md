@@ -1,0 +1,18 @@
+# english-writing-foundations-zh
+
+- Ch 0: [你大概有过这样的经历：一句英语，每个词都查过、语法也反复检查过，自认为没有错，可交上去之后，母语者读了却皱一下眉，说一句含糊的 "It's a bit awkward"。哪里别扭？他往往也说不太清。于是你只好怀疑：是不是我的英语永远差着一口气？](ch0.md) (3973 bytes)
+- Ch 1: [Chapter 1: 从"语法对"到"写得好"：句子是写作的原子](ch1.md) (23081 bytes)
+- Ch 2: [Chapter 2: 句子的类型与多样性](ch2.md) (24308 bytes)
+- Ch 3: [Chapter 3: 强动词：写作的引擎](ch3.md) (33799 bytes)
+- Ch 4: [Chapter 4: 简洁，删掉一切不干活的词](ch4.md) (29686 bytes)
+- Ch 5: [Chapter 5: 具体与精确：把模糊换成清晰](ch5.md) (28140 bytes)
+- Ch 6: [Chapter 6: 平行结构：对齐的力量](ch6.md) (27039 bytes)
+- Ch 7: [Chapter 7: 句子的重心与信息流](ch7.md) (31371 bytes)
+- Ch 8: [Chapter 8: 修饰语与指代：贴近、不悬垂、不歧义、指代清晰](ch8.md) (29613 bytes)
+- Ch 9: [Chapter 9: 从属与并列：用结构表达逻辑主次](ch9.md) (45623 bytes)
+- Ch 10: [Chapter 10: 句子的语态与语气](ch10.md) (34967 bytes)
+- Ch 11: [Chapter 11: 去中式句 I：逐字直译与流水句](ch11.md) (39890 bytes)
+- Ch 12: [Chapter 12: 去中式句 II：中式逻辑、套话与冗余](ch12.md) (37010 bytes)
+- Ch 13: [Chapter 13: 标点为句子服务](ch13.md) (37865 bytes)
+- Ch 14: [Chapter 14: 把句子打磨好（综合门诊）](ch14.md) (29464 bytes)
+- Ch 15: [Chapter 15: 句子自检与"中式句"门诊](ch15.md) (35335 bytes)

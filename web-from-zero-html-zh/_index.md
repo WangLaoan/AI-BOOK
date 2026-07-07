@@ -1,0 +1,18 @@
+# web-from-zero-html-zh
+
+- Ch 0: [你也许试过想做一个属于自己的网页：一个放得下简历和作品的个人主页、给小店做的一个简单介绍页、或者只是想看懂别人网页背后那些看着像天书的代码。可一搜"怎么做网页"，迎面而来的全是术语、工具、互相矛盾的教程，看两眼就想关掉——做网页好像要很贵的软件、要很懂电脑、要先变成某种"技术的人"才行。](ch0.md) (4350 bytes)
+- Ch 1: [Chapter 1: 网页是怎么做出来的](ch1.md) (20175 bytes)
+- Ch 2: [Chapter 2: 你的第一个网页——从一行字到能打开的文件](ch2.md) (26231 bytes)
+- Ch 3: [Chapter 3: 标签——网页的积木](ch3.md) (20101 bytes)
+- Ch 4: [Chapter 4: 网页的骨架——每个网页都长这样](ch4.md) (28698 bytes)
+- Ch 5: [Chapter 5: 文字内容——标题、段落、强调](ch5.md) (33402 bytes)
+- Ch 6: [Chapter 6: 链接——把网页连起来](ch6.md) (25740 bytes)
+- Ch 7: [Chapter 7: 图片——让网页有画面](ch7.md) (30876 bytes)
+- Ch 8: [Chapter 8: 列表——有序、无序、嵌套](ch8.md) (23843 bytes)
+- Ch 9: [Chapter 9: 表格——行和列](ch9.md) (31527 bytes)
+- Ch 10: [Chapter 10: 表单——让用户能输入](ch10.md) (39859 bytes)
+- Ch 11: [Chapter 11: 语义化标签——给骨架起有意义的名字](ch11.md) (35838 bytes)
+- Ch 12: [Chapter 12: 嵌套规则——标签不能交叉、有些标签装不进别的](ch12.md) (25637 bytes)
+- Ch 13: [Chapter 13: 把代码写整齐——缩进与注释](ch13.md) (26613 bytes)
+- Ch 14: [Chapter 14: 当网页出错时——自己找 bug](ch14.md) (46276 bytes)
+- Ch 15: [Chapter 15: 收尾——你已经能搭出一个网页了](ch15.md) (33358 bytes)

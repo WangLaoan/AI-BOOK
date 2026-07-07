@@ -1,0 +1,18 @@
+# memory-en
+
+- Ch 1: [Chapter 1: The Recording That Wasn't](ch1.md) (50944 bytes)
+- Ch 2: [Chapter 2: Encoding, Consolidation, Retrieval — Three Places It Can Fail](ch2.md) (57020 bytes)
+- Ch 3: [Chapter 3: The Many Memories](ch3.md) (66339 bytes)
+- Ch 4: [Chapter 4: The Forgetting Curve, Revisited](ch4.md) (59049 bytes)
+- Ch 5: [Chapter 5: The Memory Palace](ch5.md) (67675 bytes)
+- Ch 6: [Chapter 6: Pegs, Codes, and the Phonetic Trick](ch6.md) (60165 bytes)
+- Ch 7: [Chapter 7: Linking, Chunking, and the Power of Bizarre Imagery](ch7.md) (73706 bytes)
+- Ch 8: [Chapter 8: The Limits of Mnemonics](ch8.md) (66835 bytes)
+- Ch 9: [Chapter 9: Retrieval Practice — The Testing Effect](ch9.md) (77740 bytes)
+- Ch 10: [Chapter 10: The Spacing Effect](ch10.md) (81856 bytes)
+- Ch 11: [Chapter 11: Sleep — When Memories Get Filed](ch11.md) (84441 bytes)
+- Ch 12: [Chapter 12: Reconsolidation — The Most Disturbing Discovery](ch12.md) (79442 bytes)
+- Ch 13: [Chapter 13: The Seven Sins of Memory](ch13.md) (87634 bytes)
+- Ch 14: [Chapter 14: False Memories](ch14.md) (94142 bytes)
+- Ch 15: [Chapter 15: Memory and Identity](ch15.md) (115938 bytes)
+- Ch 16: [Chapter 16: Memory Across a Life](ch16.md) (112487 bytes)

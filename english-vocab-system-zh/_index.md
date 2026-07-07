@@ -1,0 +1,18 @@
+# english-vocab-system-zh
+
+- Ch 0: [有一种英语，语法全对、单词全认识，可懂行的人一眼就看出"这是中国人写的"。它把"开灯"写成 *open the light*、把"大雨"写成 *big rain*、把"很喜欢"写成 *very like*、把"做决定"写成 *do a decision*。每个词都没用错，错的是词与词之间，那些本该结伴出现的词，被按中文逐字配在了一起。](ch0.md) (3985 bytes)
+- Ch 1: [Chapter 1: 词不是孤立的——从"每个词都认识却写不地道"说起](ch1.md) (15896 bytes)
+- Ch 2: [Chapter 2: 搭配是什么、为什么不能逐字译](ch2.md) (16580 bytes)
+- Ch 3: [Chapter 3: 动词 + 名词——轻动词搭配（中式重灾区）](ch3.md) (20391 bytes)
+- Ch 4: [Chapter 4: 形 + 名，动 + 副，副 + 形，名 + 名](ch4.md) (17910 bytes)
+- Ch 5: [Chapter 5: 学术/考场搭配——让议论文"升级"](ch5.md) (16924 bytes)
+- Ch 6: [Chapter 6: 介词搭配——名/形/动 + 介词](ch6.md) (16478 bytes)
+- Ch 7: [Chapter 7: 短语动词 I——什么是 phrasal verb，为什么难](ch7.md) (17361 bytes)
+- Ch 8: [Chapter 8: 短语动词 II——小品词的隐喻逻辑](ch8.md) (17207 bytes)
+- Ch 9: [Chapter 9: 短语动词 III——三词短语动词、一词多义与语域](ch9.md) (18550 bytes)
+- Ch 10: [Chapter 10: 习语 I——高频可教的比喻](ch10.md) (17035 bytes)
+- Ch 11: [Chapter 11: 习语 II——中英习语对照](ch11.md) (18906 bytes)
+- Ch 12: [Chapter 12: 固定惯用法、固定词对与句式](ch12.md) (18055 bytes)
+- Ch 13: [Chapter 13: 怎么自己积累搭配——授人以渔](ch13.md) (17835 bytes)
+- Ch 14: [Chapter 14: 把搭配用起来——综合改写门诊](ch14.md) (17919 bytes)
+- Ch 15: [Chapter 15: A2→B1 自检与"中式搭配"门诊](ch15.md) (21305 bytes)

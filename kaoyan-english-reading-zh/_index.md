@@ -1,0 +1,17 @@
+# kaoyan-english-reading-zh
+
+- Ch 0: [你背完了考纲词汇，5500 多个单词刷了一遍又一遍，每个都"眼熟"。可翻开一套考研英语真题，阅读 Part A 的句子三行长、你一个一个单词都认识、连起来却不知道在说什么；做完题对答案，四个选项"每个都有点像对的"，凭感觉选的那个偏偏是错的。完形填空二十个空，每个空四个近义词，"感觉"该填这个，又错了一半。](ch0.md) (3679 bytes)
+- Ch 1: [Chapter 1: 为什么"单词都背了，考研阅读还是读不懂、做不对"](ch1.md) (18536 bytes)
+- Ch 2: [Chapter 2: 长难句解构 I：先找主干——再长的句子也是"谁怎么样"](ch2.md) (22322 bytes)
+- Ch 3: [Chapter 3: 长难句解构 II：剥修饰与理从句](ch3.md) (22793 bytes)
+- Ch 4: [Chapter 4: 长难句解构 III：插入、倒装、省略、并列与指代还原](ch4.md) (24266 bytes)
+- Ch 5: [Chapter 5: 完形填空 I：逻辑连接与语篇](ch5.md) (17778 bytes)
+- Ch 6: [Chapter 6: 完形填空 II：搭配与词义辨析](ch6.md) (17298 bytes)
+- Ch 7: [Chapter 7: 阅读 Part A I：外刊论证的套路](ch7.md) (21155 bytes)
+- Ch 8: [Chapter 8: 阅读 Part A II：细节题与词义句意题](ch8.md) (21860 bytes)
+- Ch 9: [Chapter 9: 阅读 Part A III：主旨、态度与推断题](ch9.md) (24698 bytes)
+- Ch 10: [Chapter 10: 五类干扰项：考研出题人怎么设陷阱](ch10.md) (21648 bytes)
+- Ch 11: [Chapter 11: 时间管理与做题顺序](ch11.md) (16216 bytes)
+- Ch 12: [Chapter 12: 把长难句、完形、阅读走一遍](ch12.md) (22504 bytes)
+- Ch 13: [Chapter 13: "中式读法"门诊](ch13.md) (16778 bytes)
+- Ch 14: [Chapter 14: 自检与持续提升](ch14.md) (14904 bytes)

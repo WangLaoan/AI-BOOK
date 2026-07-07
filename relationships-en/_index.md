@@ -1,0 +1,18 @@
+# relationships-en
+
+- Ch 0: [This is a book about relationships, written for adults in any configuration — partnered, married, dating, single, divorced, widowed, polyamorous, single-parent, in chosen family — who want a serious, evidence-based understanding of relationships beyond the self-help shelf. It is not a *ten ways to save your marriage* book. It is not a *Five Love Languages* book. It is not a soulmate book, a couples-therapy advertisement, a defense of monogamy, an advocacy for polyamory, or a fan-book for any specific clinician or framework. It is, instead, a calibrated synthesis of the most credible bodies of work in contemporary relationship science, drawing on decades of empirical research from social psychology, attachment theory, neuroscience, anthropology, public health, and the longest single longitudinal study of human flourishing ever conducted.](ch0.md) (13600 bytes)
+- Ch 1: [Chapter 1: Holding Hands and the Threat System](ch1.md) (44411 bytes)
+- Ch 2: [Chapter 2: Three Brain Systems — Helen Fisher's Dissociation](ch2.md) (51022 bytes)
+- Ch 3: [Chapter 3: Attachment Patterns — and the Modifiability Most Books Miss](ch3.md) (61371 bytes)
+- Ch 4: [Chapter 4: The Harvard Study — Eighty Years of Data](ch4.md) (55090 bytes)
+- Ch 5: [Chapter 5: Bids for Connection — Where Relationships Actually Live](ch5.md) (52624 bytes)
+- Ch 6: [Chapter 6: Responsiveness — The Single Most Predictive Construct](ch6.md) (55416 bytes)
+- Ch 7: [Chapter 7: Conflict and Repair — The Four Horsemen and Sue Johnson's EFT](ch7.md) (61878 bytes)
+- Ch 8: [Chapter 8: The Erotic and the Domestic — Esther Perel's Paradox](ch8.md) (64080 bytes)
+- Ch 9: [Chapter 9: Modern Demands — Finkel's All-or-Nothing Marriage](ch9.md) (57778 bytes)
+- Ch 10: [Chapter 10: Loneliness as Public Health Crisis](ch10.md) (65848 bytes)
+- Ch 11: [Chapter 11: Children and the Couple — and the Alloparent Question](ch11.md) (67566 bytes)
+- Ch 12: [Chapter 12: The Science of Repair — What Couples Therapy Actually Does](ch12.md) (67330 bytes)
+- Ch 13: [Chapter 13: Friendship and the Wider Web — Hrdy's Cooperative Breeders](ch13.md) (72328 bytes)
+- Ch 14: [Chapter 14: The Relational Life — Synthesis and the Structural Question](ch14.md) (84296 bytes)
+- Ch 15: [Appendix A: Glossary](ch15.md) (11583 bytes)

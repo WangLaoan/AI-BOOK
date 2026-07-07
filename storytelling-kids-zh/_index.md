@@ -1,0 +1,17 @@
+# storytelling-kids-zh
+
+- Ch 1: [Chapter 1: 故事不是天上掉的](ch1.md) (8597 bytes)
+- Ch 2: [Chapter 2: 故事的心脏 —— 想要 + 一个麻烦](ch2.md) (9248 bytes)
+- Ch 3: [Chapter 3: 让人记得住的角色 —— 一个怪癖，胜过十个"他很善良"](ch3.md) (9464 bytes)
+- Ch 4: [Chapter 4: 他想要什么，又怕什么](ch4.md) (9355 bytes)
+- Ch 5: [Chapter 5: 为什么"一切都很顺利"最没意思](ch5.md) (9341 bytes)
+- Ch 6: [Chapter 6: 一波接一波 —— 把麻烦越加越大](ch6.md) (11108 bytes)
+- Ch 7: [Chapter 7: 别说"他很害怕" —— 让我们看见](ch7.md) (10853 bytes)
+- Ch 8: [Chapter 8: 用眼睛耳朵鼻子写 —— 五感和具体的动作](ch8.md) (10011 bytes)
+- Ch 9: [Chapter 9: 让角色开口说话 —— 对话的魔法](ch9.md) (11277 bytes)
+- Ch 10: [Chapter 10: 第一句就抓住他 —— 开头](ch10.md) (9992 bytes)
+- Ch 11: [Chapter 11: 让人合上书还在想 —— 结尾](ch11.md) (12256 bytes)
+- Ch 12: [Chapter 12: 点子到处都是 —— 从"如果……会怎样"开始](ch12.md) (9864 bytes)
+- Ch 13: [Chapter 13: 第一遍乱七八糟没关系 —— 改写的魔法](ch13.md) (10841 bytes)
+- Ch 14: [Chapter 14: 只属于你的味道](ch14.md) (10033 bytes)
+- Ch 15: [Chapter 15: 你的故事 —— 把所有零件合起来](ch15.md) (13309 bytes)

@@ -1,0 +1,18 @@
+# glp1-weightloss-zh
+
+- Ch 0: [## 给读者的话](ch0.md) (4067 bytes)
+- Ch 1: [Chapter 1: 一支笔形针管，凭什么搅动世界](ch1.md) (13955 bytes)
+- Ch 2: [Chapter 2: 身体为什么留不住瘦——饥饿、饱腹与体重调定点](ch2.md) (12794 bytes)
+- Ch 3: [Chapter 3: 肠子里的信使——GLP-1 是什么、从哪来、为什么过去做不成药](ch3.md) (14433 bytes)
+- Ch 4: [Chapter 4: 从糖尿病药到减肥药——一次"意外"的来路](ch4.md) (13697 bytes)
+- Ch 5: [Chapter 5: 它如何让你"不饿"——少吃，而不是燃脂](ch5.md) (13110 bytes)
+- Ch 6: [Chapter 6: 双靶点与多靶点——替尔泊肽与下一代](ch6.md) (13079 bytes)
+- Ch 7: [Chapter 7: 疗效有多真——减的是什么、改善的是什么](ch7.md) (13113 bytes)
+- Ch 8: [Chapter 8: 代价是什么——副作用、肌肉流失与停药反弹](ch8.md) (13408 bytes)
+- Ch 9: [Chapter 9: 不只是减重——心血管这块硬证据](ch9.md) (12414 bytes)
+- Ch 10: [Chapter 10: 上瘾、大脑与"管住欲望"——最热的在研故事](ch10.md) (13154 bytes)
+- Ch 11: [Chapter 11: 为什么有人敢说"能治百病"——一个通路，很多疾病](ch11.md) (13342 bytes)
+- Ch 12: [Chapter 12: 钱、短缺与公平——谁用得起、谁断得了货](ch12.md) (13989 bytes)
+- Ch 13: [Chapter 13: 减重之外的社会涟漪——身材、羞耻与"意志力"叙事的瓦解](ch13.md) (13417 bytes)
+- Ch 14: [Chapter 14: 怎么理性看待这股热潮——一个普通人的判断框架](ch14.md) (13684 bytes)
+- Ch 15: [Chapter 15: 把"能治百病"重新称重](ch15.md) (14342 bytes)

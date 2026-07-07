@@ -1,0 +1,17 @@
+# english-zero-50plus-letters-zh
+
+- Ch 0: [这本书写给一个具体的人：**你**。一个五十岁上下、或者更年长一些，这辈子没正经学过英语，现在却想试一试的成年人。也许你想出国看看儿女，也许你想自己用手机查点东西、看懂超市进口商品上的字，也许你只是不想在孙辈面前对那几个英文字母束手无策。无论哪个理由，这本书都为你而写。](ch0.md) (3282 bytes)
+- Ch 1: [Chapter 1: 五十岁学英语，从这里开始](ch1.md) (11005 bytes)
+- Ch 2: [Chapter 2: 26 个字母：先认脸、再认名](ch2.md) (11829 bytes)
+- Ch 3: [Chapter 3: 字母的名字 ≠ 字母的音](ch3.md) (10166 bytes)
+- Ch 4: [Chapter 4: 五个元音字母和它们最基本的音](ch4.md) (11273 bytes)
+- Ch 5: [Chapter 5: 辅音字母的音](ch5.md) (9854 bytes)
+- Ch 6: [Chapter 6: 拼读引擎：把辅音和元音拼起来](ch6.md) (11003 bytes)
+- Ch 7: [Chapter 7: 神奇的 e 和长元音](ch7.md) (10839 bytes)
+- Ch 8: [Chapter 8: 常见字母组合（上）：辅音组合](ch8.md) (11264 bytes)
+- Ch 9: [Chapter 9: 常见字母组合（下）：元音组合](ch9.md) (11713 bytes)
+- Ch 10: [Chapter 10: 中文里没有的几个音](ch10.md) (13170 bytes)
+- Ch 11: [Chapter 11: 音标入门：字典里那串符号是你的朋友](ch11.md) (11768 bytes)
+- Ch 12: [Chapter 12: 重音：英语单词也有"轻重"](ch12.md) (7149 bytes)
+- Ch 13: [Chapter 13: 把拼读用起来：读出你的第一批词](ch13.md) (11750 bytes)
+- Ch 14: [Chapter 14: 收个尾：你已经能读了](ch14.md) (9767 bytes)

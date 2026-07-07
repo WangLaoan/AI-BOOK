@@ -1,0 +1,16 @@
+# quantum-computing-zh
+
+- Ch 0: [你大概是带着困惑翻开这本书的。](ch0.md) (4461 bytes)
+- Ch 1: [Chapter 1: 量子计算，被高估还是被低估了？](ch1.md) (14652 bytes)
+- Ch 2: [Chapter 2: 经典比特 vs 量子比特：先打掉第一个误解](ch2.md) (14860 bytes)
+- Ch 3: [Chapter 3: 叠加、纠缠、干涉：量子的三件套到底是什么](ch3.md) (15145 bytes)
+- Ch 4: [Chapter 4: 量子计算凭什么快：是干涉，不是并行](ch4.md) (17109 bytes)
+- Ch 5: [Chapter 5: Shor 算法与 RSA：真实威胁，但有多近？](ch5.md) (17430 bytes)
+- Ch 6: [Chapter 6: Grover 与量子模拟：别的还能干什么](ch6.md) (14989 bytes)
+- Ch 7: [Chapter 7: 退相干与纠错：真正的拦路虎](ch7.md) (16643 bytes)
+- Ch 8: [Chapter 8: 量子优越性：那几分钟，与它引发的争论](ch8.md) (18346 bytes)
+- Ch 9: [Chapter 9: 各条硬件路线：超导、离子阱、光量子、中性原子、拓扑](ch9.md) (18339 bytes)
+- Ch 10: [Chapter 10: NISQ：我们其实还在很早期](ch10.md) (15471 bytes)
+- Ch 11: [Chapter 11: 被高估的与被低估的：给五大炒作称重](ch11.md) (18204 bytes)
+- Ch 12: [Chapter 12: 它会怎样改变世界（如果成熟）：务实的展望](ch12.md) (14995 bytes)
+- Ch 13: [Chapter 13: 把"量子霸权"重新称重](ch13.md) (17443 bytes)

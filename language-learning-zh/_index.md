@@ -1,0 +1,17 @@
+# language-learning-zh
+
+- Ch 0: [AI 已经能翻译一切。实时同声传译正在成为标配。翻译质量越来越接近母语者。](ch0.md) (3740 bytes)
+- Ch 1: [Chapter 1: 翻译软件已经很好了，我还需要学吗？](ch1.md) (36840 bytes)
+- Ch 2: [Chapter 2: 母语的牢笼](ch2.md) (49310 bytes)
+- Ch 3: [Chapter 3: 一门语言，一种现实切割](ch3.md) (58485 bytes)
+- Ch 4: [Chapter 4: 耳朵的重新校准](ch4.md) (48639 bytes)
+- Ch 5: [Chapter 5: 开口之前的沉默](ch5.md) (48118 bytes)
+- Ch 6: [Chapter 6: 语法不是规则，是世界观](ch6.md) (58320 bytes)
+- Ch 7: [Chapter 7: 词汇的深度问题](ch7.md) (44219 bytes)
+- Ch 8: [Chapter 8: 高原期的真相](ch8.md) (53333 bytes)
+- Ch 9: [Chapter 9: AI 作为语言学伴](ch9.md) (73607 bytes)
+- Ch 10: [Chapter 10: 沉浸式学习在 AI 时代能做多彻底](ch10.md) (85471 bytes)
+- Ch 11: [Chapter 11: 输出的时机](ch11.md) (85917 bytes)
+- Ch 12: [Chapter 12: 突破的时刻](ch12.md) (30621 bytes)
+- Ch 13: [Chapter 13: AI 翻译 vs. 真正理解](ch13.md) (36251 bytes)
+- Ch 14: [Chapter 14: 第二自我](ch14.md) (51586 bytes)

@@ -1,0 +1,17 @@
+# english-translation-zh
+
+- Ch 0: [你大概有过这样的经历：一句英语，每个词都认识，译成中文却读着像机器翻的，满纸"的"字、满纸"被"字，怎么看都不像人话；或者反过来，一句中文，意思你再清楚不过，译成英语却处处别扭，"开灯"成了 *open the light*，"大雨"成了 *big rain*，老外看了直皱眉。前一种病叫**翻译腔**，后一种病叫**中式英语**。它们方向相反，却同出一源：**以为翻译就是把每个词换成另一种语言的词。**](ch0.md) (3571 bytes)
+- Ch 1: [Chapter 1: 翻译为什么"不是把每个词换成另一种语言的词"](ch1.md) (17318 bytes)
+- Ch 2: [Chapter 2: 中英对比的根：一切译法都从这里来](ch2.md) (21060 bytes)
+- Ch 3: [Chapter 3: 英译汉 I：理解关，先吃透英语](ch3.md) (17381 bytes)
+- Ch 4: [Chapter 4: 英译汉 II：去翻译腔/欧化中文](ch4.md) (19821 bytes)
+- Ch 5: [Chapter 5: 汉译英 I：理解关，先吃透中文](ch5.md) (14811 bytes)
+- Ch 6: [Chapter 6: 汉译英 II：搭骨架，主语、谓语与形合结构](ch6.md) (17396 bytes)
+- Ch 7: [Chapter 7: 汉译英 III：去中式英语 Chinglish](ch7.md) (21353 bytes)
+- Ch 8: [Chapter 8: 共通转换技巧：词性、语态、增减、引申](ch8.md) (18825 bytes)
+- Ch 9: [Chapter 9: 拆句与合句：把句子重新切分](ch9.md) (14276 bytes)
+- Ch 10: [Chapter 10: 文化负载词与专有名词（双向）](ch10.md) (18146 bytes)
+- Ch 11: [Chapter 11: 忠实与通顺：翻译的两条标准](ch11.md) (17513 bytes)
+- Ch 12: [Chapter 12: 双向各走一遍完整翻译](ch12.md) (17982 bytes)
+- Ch 13: [Chapter 13: "翻译腔/中式英语"双向门诊](ch13.md) (16874 bytes)
+- Ch 14: [Chapter 14: 自检与持续提升](ch14.md) (16550 bytes)

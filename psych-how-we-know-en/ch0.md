@@ -1,0 +1,20 @@
+Almost everything you have absorbed about the human mind arrived without your permission. The "fact" that Mozart makes babies smarter, that a two-minute power pose rewires your hormones, that willpower drains like a battery, that dozens once watched a woman die and did nothing, these reached you not as studies you evaluated but as stories that felt true, repeated until they hardened into common knowledge. Some of them are real. Some are mirages. Most are something stranger in between: a sturdy core of truth wrapped in a false popular story. The trouble is that, as things stand, you have no way to tell which is which, and neither, for a long time, did psychology itself.
+
+
+This book is the cure for that helplessness. It is the first volume of *The Branches of the Mind*, and its job is not to tell you facts about the mind. It is to hand you the *eye* that the rest of the series, and the rest of your life as a reader of psychology, will depend on: a working, scientific way of asking how psychology knows what it claims, and of telling a robust finding from a shaky one. You need no statistics, no mathematics, and no prior psychology to read it. Everything is built from concrete scenes and intuition, and there is not a single formula in these pages.
+
+
+The spine of the book is the most gripping story modern psychology has to tell: the **replication crisis**. Around 2011, the field made a horrifying discovery, that its standard methods could produce convincing, published, "statistically significant" evidence for things that were simply not true, and it responded not by hiding the problem but by turning its methods on itself, re-running its famous studies, and rebuilding its practices so it could not be fooled the same way again. That story is usually told as either an embarrassment ("psychology is junk") or a whitewash ("nothing to see here"). Both are wrong, and learning why is most of what you will gain here. The honest version is far more interesting and far more useful: psychology is a real, hard, **self-correcting** science that caught itself making mistakes and is fixing them, which is precisely what a science doing its job looks like. A field that audits itself this fearlessly has earned not your blind trust, but something better, your calibrated confidence.
+
+
+You will get the most from this book by treating it as training, not information. The chapters build a toolkit, the logic of experiments and the trap of mistaking correlation for cause; the slippery business of measuring invisible things like happiness and willpower; the statistics of being fooled, taught entirely by scene; the crisis itself and the careful grading of which famous findings held, which fell, and which are still being argued; and finally a portable five-question "detector" you can run on any psychology claim you ever meet. The exercises are not quizzes with tidy answers but judgment prompts, the kind your Socratopia companion will think through with you out loud, because the goal is not to memorize verdicts (which go stale) but to internalize the questions (which never expire).
+
+
+The book is read aloud and taught conversationally by your companion, so let it. Argue with it. Try the detector on the next headline you see. Notice when a finding feels so meaningful that you stop asking how anyone knows it, that is exactly the moment to ask hardest. By the end you will not believe less about the mind. You will believe more *accurately*, and you will do the grading yourself. That freedom, the calm of a mind that knows how it can be fooled and has the tools to work with its own fallibility rather than against it, is the real gift of learning how psychology knows. Welcome to the foundation.
+
+
+---
+
+© Socratopia — socratopia.appNext →The Fact That Wasn't•*Talking through what you just read helps it stick. Want to continue?
+
+Download FreeSocratopia · No reading required · No language barrier

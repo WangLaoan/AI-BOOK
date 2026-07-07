@@ -1,0 +1,17 @@
+# english-vocab-fluency-zh
+
+- Ch 0: [认识一个词，不等于在该用它的地方选中它。](ch0.md) (3650 bytes)
+- Ch 1: [Chapter 1: 认识词 ≠ 会选词：从"挑错那个近义词"说起](ch1.md) (14020 bytes)
+- Ch 2: [Chapter 2: 近义词为什么不能随便换：三把尺](ch2.md) (13147 bytes)
+- Ch 3: [Chapter 3: 近义动词辨析（日常出错最多）](ch3.md) (16120 bytes)
+- Ch 4: [Chapter 4: 近义形容词 / 名词辨析](ch4.md) (13004 bytes)
+- Ch 5: [Chapter 5: 易混词：形近义异（中国人高频混淆）](ch5.md) (11549 bytes)
+- Ch 6: [Chapter 6: 中文一词对应英文多词：从日常到学术](ch6.md) (18533 bytes)
+- Ch 7: [Chapter 7: 一词多义：熟词僻义](ch7.md) (11788 bytes)
+- Ch 8: [Chapter 8: 词义为什么能引申：从本义到隐喻](ch8.md) (12799 bytes)
+- Ch 9: [Chapter 9: 内涵与褒贬：同义不同色](ch9.md) (11873 bytes)
+- Ch 10: [Chapter 10: 语域：正式 / 口语、英式 / 美式](ch10.md) (12482 bytes)
+- Ch 11: [Chapter 11: 搭配决定选词：在近义里靠搭配定夺](ch11.md) (11508 bytes)
+- Ch 12: [Chapter 12: 怎么自己辨析：四步法](ch12.md) (12432 bytes)
+- Ch 13: [Chapter 13: 把辨析用起来](ch13.md) (11493 bytes)
+- Ch 14: [Chapter 14: B1→B2 自检、"选错词"门诊与通往 C1](ch14.md) (13567 bytes)

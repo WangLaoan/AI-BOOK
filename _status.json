@@ -1,0 +1,1442 @@
+{
+  "academic-writing-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "accounting-analysis-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "accounting-foundations-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "accounting-statements-en": {
+    "status": "done",
+    "chapters": 14
+  },
+  "accounting-statements-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "accounting-analysis-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "active-listening-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "accounting-foundations-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "ai-for-kids-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "ai-engineering-en": {
+    "status": "done",
+    "chapters": 30
+  },
+  "ancient-chinese-warfare-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "animal-why-kids-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "anti-moral-manipulation-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "ap-apush-causation-en": {
+    "status": "done",
+    "chapters": 30
+  },
+  "ap-apush-sources-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "ap-apush-themes-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "ai-science-II-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "ap-csp-thinking-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "ap-eng-syntax-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "ap-argument-toolkit-en": {
+    "status": "done",
+    "chapters": 30
+  },
+  "ap-gov-cases-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "ap-humangeo-patterns-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "ap-macro-engine-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "ap-gov-constitution-en": {
+    "status": "done",
+    "chapters": 31
+  },
+  "ap-micro-failures-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "ap-macro-policy-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "ap-psych-limits-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "ap-micro-margin-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "ai-science-III-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "ap-psych-pathology-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "ap-stats-deception-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "algebra-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "ai-science-I-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "ap-stats-inference-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "ap-world-trade-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "ap-world-empires-en": {
+    "status": "done",
+    "chapters": 29
+  },
+  "argumentation-kids-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "argumentative-essay-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "behavioral-economics-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "attention-economy-zh": {
+    "status": "done",
+    "chapters": 28
+  },
+  "body-journey-kids-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "brain-computer-interface-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "cancer-immunotherapy-zh": {
+    "status": "done",
+    "chapters": 13
+  },
+  "c-programming-ai-era-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "ai-science-for-econ-zh": {
+    "status": "done",
+    "chapters": 35
+  },
+  "cet-listening-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "cet-reading-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "astronomy-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "cet-writing-translation-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "civil-code-china-zh": {
+    "status": "done",
+    "chapters": 11
+  },
+  "chengyu-china-kids-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "child-development-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "chinese-poetry-prosody-zh": {
+    "status": "done",
+    "chapters": 29
+  },
+  "civilservice-interview-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "chemistry-experiments-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "civilservice-intro-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "civilservice-shenlun-xiaoti-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "civilservice-xingce-changshi-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "civilservice-xingce-panduan-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "civilservice-xingce-intro-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "civilservice-xingce-shuliang-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "civilservice-xingce-yanyu-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "classical-chinese-reading-zh": {
+    "status": "done",
+    "chapters": 26
+  },
+  "civilservice-xingce-ziliao-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "close-listening-bach-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "climate-science-en": {
+    "status": "done",
+    "chapters": 28
+  },
+  "close-listening-beethoven-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "close-listening-brahms-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "calculus-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "close-listening-schubert-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "close-listening-chopin-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "close-listening-mozart-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "close-listening-classical-en": {
+    "status": "done",
+    "chapters": 28
+  },
+  "close-looking-rembrandt-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "close-listening-tchaikovsky-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "close-looking-hokusai-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "close-looking-caravaggio-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "close-looking-van-gogh-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "close-looking-monet-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "close-looking-vermeer-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "cognitive-science-of-investing-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "cloud-native-platform-engineering-en": {
+    "status": "done",
+    "chapters": 30
+  },
+  "cognitive-biases-kids-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "college-biology-zh": {
+    "status": "done",
+    "chapters": 25
+  },
+  "college-chemistry-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "college-computer-fundamentals-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "command-ai-adult-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "college-major-decision-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "command-ai-adult-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "commercial-spaceflight-zh": {
+    "status": "done",
+    "chapters": 12
+  },
+  "command-ai-teen-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "command-ai-teen-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "college-physics-zh": {
+    "status": "done",
+    "chapters": 31
+  },
+  "computational-thinking-kids-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "computational-thinking-kids-zh": {
+    "status": "done",
+    "chapters": 13
+  },
+  "complexity-science-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "combinatorics-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "contract-logic-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "computer-networks-en": {
+    "status": "done",
+    "chapters": 32
+  },
+  "computer-architecture-en": {
+    "status": "done",
+    "chapters": 34
+  },
+  "copywriting-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "concurrent-parallel-programming-en": {
+    "status": "done",
+    "chapters": 33
+  },
+  "copywriting-zh": {
+    "status": "done",
+    "chapters": 25
+  },
+  "competitive-programming-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "corporate-finance-en": {
+    "status": "done",
+    "chapters": 29
+  },
+  "creative-writing-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "critical-thinking-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "complex-analysis-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "data-engineering-ai-stack-en": {
+    "status": "done",
+    "chapters": 31
+  },
+  "cryptography-story-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "debugging-thinking-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "designing-apis-distributed-communication-en": {
+    "status": "done",
+    "chapters": 29
+  },
+  "decision-making-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "database-systems-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "disagreement-kids-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "distributed-systems-en": {
+    "status": "done",
+    "chapters": 30
+  },
+  "earthsci-atmosphere-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "earthsci-ecology-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "discrete-math-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "earthsci-geology-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "econ-breakdown-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "earthsci-oceans-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "earthsci-landscape-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "earthsci-stratigraphy-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "economics-kids-zh": {
+    "status": "done",
+    "chapters": 28
+  },
+  "english-grammar-fluency-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "engineering-thinking-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "elementary-math-competition-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "engineering-cybernetics-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "english-grammar-foundations-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "english-grammar-system-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "english-speaking-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "english-reading-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "english-pronunciation-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "english-translation-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "english-vocab-system-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "english-vocab-fluency-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "english-writing-foundations-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "english-zero-50plus-sentences-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "english-vocab-foundations-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "english-writing-fluency-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "english-zero-50plus-letters-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "english-writing-system-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "english-zero-50plus-speaking-zh": {
+    "status": "done",
+    "chapters": 13
+  },
+  "entrepreneurship-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "fakao-administrative-law-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "ethical-reasoning-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "exercise-en": {
+    "status": "done",
+    "chapters": 15
+  },
+  "everyday-physics-en": {
+    "status": "done",
+    "chapters": 28
+  },
+  "fakao-civil-law-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "everyday-chemistry-zh": {
+    "status": "done",
+    "chapters": 32
+  },
+  "fakao-civil-procedure-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "fakao-commercial-economic-law-zh": {
+    "status": "done",
+    "chapters": 25
+  },
+  "fakao-criminal-law-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "fakao-criminal-procedure-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "fakao-jurisprudence-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "family-boundaries-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "fakao-international-law-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "foreign-trade-english-b2b-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "french-grammar-fluency-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "french-grammar-foundations-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "foreign-trade-english-ecommerce-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "french-grammar-system-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "fusion-energy-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "foundations-of-finance-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "game-ai-patterns-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "game-design-compelling-en": {
+    "status": "done",
+    "chapters": 30
+  },
+  "game-code-anatomy-en": {
+    "status": "done",
+    "chapters": 32
+  },
+  "game-design-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "gaokao-english-grammar-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "geography-exam-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "genetics-en": {
+    "status": "done",
+    "chapters": 28
+  },
+  "german-grammar-fluency-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "glp1-weightloss-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "german-grammar-foundations-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "getting-to-know-ai-en": {
+    "status": "done",
+    "chapters": 17
+  },
+  "gushi-poets-kids-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "german-grammar-system-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "functional-analysis-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "health-wellness-en": {
+    "status": "done",
+    "chapters": 12
+  },
+  "hanzi-stories-kids-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "health-wellness-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "habit-en": {
+    "status": "done",
+    "chapters": 17
+  },
+  "high-school-chemistry-picture-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "history-of-economic-thought-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "high-school-math-why-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "history-of-evolution-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "history-of-philosophy-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "history-of-science-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "history-of-technology-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "highschool-math-zh": {
+    "status": "done",
+    "chapters": 31
+  },
+  "high-school-physics-picture-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "how-to-learn-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "hs-chemistry-reactions-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "hs-chemistry-structure-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "hs-biology-zh": {
+    "status": "done",
+    "chapters": 33
+  },
+  "hs-organic-chemistry-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "hs-electromagnetism-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "hs-mechanics-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "hs-waves-light-modern-physics-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "human-body-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "human-body-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "ielts-listening-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "ielts-reading-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "ielts-speaking-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "ielts-writing-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "indie-game-playbook-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "humans-biology-zh": {
+    "status": "done",
+    "chapters": 27
+  },
+  "industrychain-ai-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "industrychain-aerospace-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "industrychain-agriculture-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "industrychain-automotive-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "industrychain-petrochem-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "industrychain-media-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "industrychain-framework-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "industrychain-mining-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "industrychain-pharma-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "industrychain-power-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "insurance-china-zh": {
+    "status": "done",
+    "chapters": 11
+  },
+  "industrychain-robotics-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "industrychain-renewable-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "industrychain-semiconductor-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "industrychain-shipping-zh": {
+    "status": "done",
+    "chapters": 23
+  },
+  "insurance-risk-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "introduction-to-psychology-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "investment-foundation-economics-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "information-theory-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "investment-foundation-ethics-en": {
+    "status": "done",
+    "chapters": 17
+  },
+  "investment-foundation-equity-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "investment-foundation-portfolio-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "investment-foundation-fra-en": {
+    "status": "done",
+    "chapters": 17
+  },
+  "investment-foundation-fixed-income-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "investment-foundation-quant-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "introduction-to-proofs-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "italian-grammar-fluency-en": {
+    "status": "done",
+    "chapters": 17
+  },
+  "italian-grammar-foundations-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "italian-grammar-system-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "junior-high-chemistry-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "job-interview-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "junior-high-biology-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "javascript-typescript-en": {
+    "status": "done",
+    "chapters": 35
+  },
+  "investments-en": {
+    "status": "done",
+    "chapters": 34
+  },
+  "junior-high-english-grammar-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "junior-high-physics-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "kaoyan-english-reading-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "kaoyan-cs-os-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "kaoyan-english-grammar-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "kaoyan-cs-network-zh": {
+    "status": "done",
+    "chapters": 27
+  },
+  "kaoyan-english-translation-zh": {
+    "status": "done",
+    "chapters": 13
+  },
+  "kaoyan-english-writing-zh": {
+    "status": "done",
+    "chapters": 13
+  },
+  "kaoyan-cs-data-structures-zh": {
+    "status": "done",
+    "chapters": 29
+  },
+  "kaoyan-cs-organization-zh": {
+    "status": "done",
+    "chapters": 27
+  },
+  "kitchen-bread-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "kitchen-coffee-tea-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "kitchen-cooking-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "labor-law-china-zh": {
+    "status": "done",
+    "chapters": 12
+  },
+  "kitchen-fermentation-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "kitchen-why-kids-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "language-learning-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "learning-how-to-learn-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "legal-thinking-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "kaoyan-math-calculus-zh": {
+    "status": "done",
+    "chapters": 29
+  },
+  "logic-arguments-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "linguistics-for-kids-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "kaoyan-math-probability-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "logic-predicate-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "longevity-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "logic-propositional-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "kaoyan-math-linear-algebra-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "macroeconomics-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "management-middle-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "management-employee-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "management-executive-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "machine-learning-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "linear-algebra-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "math-big-ideas-kids-zh": {
+    "status": "done",
+    "chapters": 19
+  },
+  "math-in-life-kids-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "math-patterns-nature-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "math-problem-solving-zh": {
+    "status": "done",
+    "chapters": 24
+  },
+  "math-survival-junior-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "math-for-game-devs-en": {
+    "status": "done",
+    "chapters": 33
+  },
+  "math-survival-high-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "mathematical-modeling-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "memory-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "microeconomics-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "math-survival-university-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "motivation-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "modern-chinese-reading-zh": {
+    "status": "done",
+    "chapters": 20
+  },
+  "modern-web-development-en": {
+    "status": "done",
+    "chapters": 29
+  },
+  "nuclear-smr-zh": {
+    "status": "done",
+    "chapters": 12
+  },
+  "negotiation-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "modern-physics-en": {
+    "status": "done",
+    "chapters": 29
+  },
+  "personal-finance-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "nutrition-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "operating-systems-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "measure-theory-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "persuasive-writing-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "number-theory-zh": {
+    "status": "done",
+    "chapters": 22
+  },
+  "portuguese-grammar-fluency-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "philosophy-intro-zh": {
+    "status": "done",
+    "chapters": 25
+  },
+  "portuguese-grammar-foundations-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "physchem-i-thermo-kinetics-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "physics-experiments-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "portuguese-grammar-system-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "physchem-ii-quantum-statmech-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "probability-kids-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "procrastination-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "psych-how-we-know-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "psych-evolutionary-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "programming-languages-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "primary-math-zh": {
+    "status": "done",
+    "chapters": 26
+  },
+  "psych-neuro-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "probability-statistics-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "psych-perception-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "psych-personality-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "psych-social-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "psychology-experiments-en": {
+    "status": "done",
+    "chapters": 17
+  },
+  "quantum-computing-zh": {
+    "status": "done",
+    "chapters": 14
+  },
+  "rights-defense-china-zh": {
+    "status": "done",
+    "chapters": 12
+  },
+  "public-speaking-en": {
+    "status": "done",
+    "chapters": 18
+  },
+  "relationships-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "room-temp-superconductivity-zh": {
+    "status": "done",
+    "chapters": 12
+  },
+  "python-programming-ai-era-en": {
+    "status": "done",
+    "chapters": 35
+  },
+  "rna-medicine-zh": {
+    "status": "done",
+    "chapters": 18
+  },
+  "science-of-emotions-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "real-analysis-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "scientific-thinking-kids-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "self-deception-en": {
+    "status": "done",
+    "chapters": 15
+  },
+  "security-engineering-ai-era-en": {
+    "status": "done",
+    "chapters": 32
+  },
+  "sleep-en": {
+    "status": "done",
+    "chapters": 15
+  },
+  "science-of-parenting-en": {
+    "status": "done",
+    "chapters": 28
+  },
+  "quantitative-finance-en": {
+    "status": "done",
+    "chapters": 31
+  },
+  "sky-wonder-kids-zh": {
+    "status": "done",
+    "chapters": 21
+  },
+  "sociology-everyday-life-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "sociology-imagination-en": {
+    "status": "done",
+    "chapters": 22
+  },
+  "spanish-grammar-fluency-en": {
+    "status": "done",
+    "chapters": 19
+  },
+  "sociology-inequality-en": {
+    "status": "done",
+    "chapters": 23
+  },
+  "software-engineering-craft-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "spanish-grammar-system-en": {
+    "status": "done",
+    "chapters": 21
+  },
+  "spanish-grammar-foundations-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "stoicism-en": {
+    "status": "done",
+    "chapters": 16
+  },
+  "stress-en": {
+    "status": "done",
+    "chapters": 14
+  },
+  "sql-thinking-in-data-en": {
+    "status": "done",
+    "chapters": 33
+  },
+  "storytelling-kids-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "system-design-en": {
+    "status": "done",
+    "chapters": 28
+  },
+  "teen-brain-zh": {
+    "status": "done",
+    "chapters": 29
+  },
+  "time-travel-tech-rome-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "treasures-british-museum-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "statistical-thinking-en": {
+    "status": "done",
+    "chapters": 27
+  },
+  "treasures-louvre-en": {
+    "status": "done",
+    "chapters": 26
+  },
+  "time-travel-tech-zh": {
+    "status": "done",
+    "chapters": 25
+  },
+  "treasures-met-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "web-from-zero-css-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "web-from-zero-javascript-zh": {
+    "status": "done",
+    "chapters": 17
+  },
+  "web-from-zero-html-zh": {
+    "status": "done",
+    "chapters": 16
+  },
+  "workplace-relationships-en": {
+    "status": "done",
+    "chapters": 24
+  },
+  "young-ceo-zh": {
+    "status": "done",
+    "chapters": 15
+  },
+  "workplace-writing-en": {
+    "status": "done",
+    "chapters": 20
+  },
+  "understanding-ai-en": {
+    "status": "done",
+    "chapters": 25
+  },
+  "world-history-why-zh": {
+    "status": "done",
+    "chapters": 23
+  }
+}

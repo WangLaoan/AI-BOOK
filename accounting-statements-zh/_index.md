@@ -1,0 +1,18 @@
+# accounting-statements-zh
+
+- Ch 0: [第一卷《会计如何运作》教了你一台普适的机器：会计恒等式、借和贷、权责发生制、整套会计循环，最后你亲手从一堆真实业务里，编出了利润表、资产负债表、现金流量表。学完第一卷，你会*编*报表了。](ch0.md) (3926 bytes)
+- Ch 1: [Chapter 1: 报表是选择，不只是事实](ch1.md) (21365 bytes)
+- Ch 2: [Chapter 2: 收入确认的五步法](ch2.md) (6014 bytes)
+- Ch 3: [Chapter 3: 时点还是时段、可变对价与"限制"](ch3.md) (4404 bytes)
+- Ch 4: [Chapter 4: 存货计价：先进先出、加权平均与营业成本](ch4.md) (5001 bytes)
+- Ch 5: [Chapter 5: 成本与可变现净值孰低、跌价准备与毛利](ch5.md) (6726 bytes)
+- Ch 6: [Chapter 6: 资本化还是费用化、四种折旧法](ch6.md) (7453 bytes)
+- Ch 7: [Chapter 7: 减值、不得重估、研发与商誉](ch7.md) (3388 bytes)
+- Ch 8: [Chapter 8: 应收账款与预期信用损失](ch8.md) (5648 bytes)
+- Ch 9: [Chapter 9: 应付项目、增值税、递延所得税与营运资本](ch9.md) (4816 bytes)
+- Ch 10: [Chapter 10: 应付债券与实际利率法](ch10.md) (6161 bytes)
+- Ch 11: [Chapter 11: 租赁：使用权资产与租赁负债](ch11.md) (4992 bytes)
+- Ch 12: [Chapter 12: 所有者权益与其他综合收益](ch12.md) (5968 bytes)
+- Ch 13: [Chapter 13: 现金流量表深讲（上）：三类活动与直接法正表](ch13.md) (10788 bytes)
+- Ch 14: [Chapter 14: 现金流量表深讲（下）：间接法附注与为何最难操纵](ch14.md) (9039 bytes)
+- Ch 15: [Chapter 15: 三表咬合、附注的作用与判断的诚实清算](ch15.md) (2430 bytes)

@@ -1,0 +1,23 @@
+In Volume I, you learned to build a correct French sentence in the present. You can make a noun and its adjective agree, choose the right article, conjugate the everyday verbs, tell *tu* from *vous*, and say *no* and ask a question. That is real ground won. But notice what you still cannot do. You cannot tell someone what happened yesterday, because French keeps its past in two tenses whose difference has no clean English equivalent — and one of them makes the verb's ending *agree*, the way an adjective does. You cannot yet say *I've already eaten one, give me another* without naming the thing twice, because you are missing the little words **y** and **en** that stand in for whole phrases. You cannot say *the book I was telling you about*, because you have not met the relative pronouns that stitch two ideas into one. In short: you can speak French, but you cannot yet *narrate* in it.
+
+
+This book is where French becomes a language you can tell stories in.
+
+
+The premise of the series holds. French grammar is not a list of forms to memorize; it is a logic to understand, and once you see the logic the forms follow. The choice between the two past tenses — the *passé composé* and the *imparfait* — is not a coin flip between "past" and "used to." It is a way of seeing: a camera that either clicks a photo of a finished event or films the scene unfolding around it. The pronouns **y** and **en** are not arbitrary; they exist precisely so you never have to repeat an *à*-phrase or a *de*-phrase. The famous past-participle agreement is not a trap; it faithfully tracks something that already appeared in the sentence. Taught for their reasons — and with every plausible *wrong* intuition named and refuted — these stop being a pile of exceptions and become one working machine.
+
+
+**How this book is built.** Every chapter opens with a problem or a scene, not a rule. You meet the pattern in action, then you name it, then you drill it. Every grammar chapter carries its own "common wrong intuition, and why it fails," because the fastest way to learn the right form is to understand exactly why the tempting wrong one is wrong. The two hardest, highest-value zones — the *passé composé* with its auxiliary and its agreement (Chapters 5–6), the aspect choice that is this volume's mountain (Chapter 8), and the pronouns **y** and **en** (Chapter 3) — are given room to breathe. And because producing the form matters more here than recognizing it, the exercises carry more of the load than in most books: you will conjugate, choose the aspect and say *why*, replace a phrase with **y** or **en**, order a string of pronouns, give a command with its pronouns attached, and narrate short scenes in the past. Every answer is worked in full.
+
+
+**How to use it with your companion.** This book is read and taught by your Socratopia AI companion, which delivers the lesson in your own language and checks the French you produce in real time. The answer keys are visible on purpose: they are the companion's teaching script, not a temptation to peek. Your job is to *produce* — to say the form, make the choice, tell the story — and let the companion catch and correct you. A word of honesty carried over from Volume I: this is a book about *structure*, not sound. French hides a large gap between spelling and pronunciation — silent letters, liaison, nasal vowels — and a book cannot speak. New forms whose pronunciation you could not guess carry a light phonetic gloss the first time they appear, but you should pair this volume with an audio tool and keep listening.
+
+
+**Where this volume sits.** Volume I gave you the A1 spine. This volume — *The French Machine* — takes you to the threshold of B1: in command of the working machine of French across time. Volume III, *Sounding French*, is where *correct* becomes *natural* — the subjunctive, the full conditional sentences, the passive, the deeper relatives, the matters of register that make French sound native. That is the road ahead. For now, the goal is within reach and worth every drill: by the last chapter you will be able to tell a real story in correct French, switching the camera between the background and the events, placing every pronoun without thinking, and getting the agreement right. Let us build the machine.
+
+
+---
+
+© Socratopia — socratopia.appNext →From the Present to a Real Language•*Talking through what you just read helps it stick. Want to continue?
+
+Download FreeSocratopia · No reading required · No language barrier

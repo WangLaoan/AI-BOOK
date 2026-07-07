@@ -1,0 +1,15 @@
+# english-zero-50plus-speaking-zh
+
+- Ch 0: [如果你翻开这本书，那么你多半已经走完了前面两卷：认得了字母、拼得出生词的音，也能把单词搭成一句简单的话。现在，你站在最让人心里打鼓的那道门前，**开口，对一个真的外国人，说英语。**](ch0.md) (3214 bytes)
+- Ch 1: [Chapter 1: 从会造句到敢开口](ch1.md) (13863 bytes)
+- Ch 2: [Chapter 2: 见面与寒暄](ch2.md) (18900 bytes)
+- Ch 3: [Chapter 3: 数字、价格、时间](ch3.md) (19672 bytes)
+- Ch 4: [Chapter 4: 在餐厅：点餐与买单](ch4.md) (19586 bytes)
+- Ch 5: [Chapter 5: 购物、付款与取钱](ch5.md) (22236 bytes)
+- Ch 6: [Chapter 6: 问路与交通：找地方、打车、坐车](ch6.md) (20513 bytes)
+- Ch 7: [Chapter 7: 机场、酒店、出入境](ch7.md) (23183 bytes)
+- Ch 8: [Chapter 8: 看病、药店与紧急求助](ch8.md) (25106 bytes)
+- Ch 9: [Chapter 9: 打电话、视频与上网：和孙辈、和外面](ch9.md) (23540 bytes)
+- Ch 10: [Chapter 10: 听不懂怎么办](ch10.md) (29322 bytes)
+- Ch 11: [Chapter 11: 简单闲聊](ch11.md) (19703 bytes)
+- Ch 12: [Chapter 12: 把英语学下去：你已经能开口了](ch12.md) (23750 bytes)

@@ -1,0 +1,18 @@
+# management-employee-zh
+
+- Ch 1: [Chapter 1: 你不是老板：员工位置的客观约束](ch1.md) (47690 bytes)
+- Ch 2: [Chapter 2: 三种错觉：怀才不遇 / 老板昏庸 / 卷或躺](ch2.md) (56417 bytes)
+- Ch 3: [Chapter 3: 这本书读什么：现代管理学是什么，中国组织的异质性是什么](ch3.md) (59923 bytes)
+- Ch 4: [Chapter 4: 激励与意义：钱不是动机，但低于公平阈值时它会摧毁动机](ch4.md) (64438 bytes)
+- Ch 5: [Chapter 5: 反馈：怎么读、怎么要、怎么吸收](ch5.md) (71388 bytes)
+- Ch 6: [Chapter 6: 决策：员工的决策大多是职业决策](ch6.md) (73730 bytes)
+- Ch 7: [Chapter 7: 沟通：被听见、被记住、被复用](ch7.md) (53185 bytes)
+- Ch 8: [Chapter 8: 冲突与谈判：把关系冲突降级为任务冲突](ch8.md) (59510 bytes)
+- Ch 9: [Chapter 9: 信任与心理安全：建立可信度与识别有毒团队](ch9.md) (55815 bytes)
+- Ch 10: [Chapter 10: 团队中的成员角色：你在团队里到底扮演什么](ch10.md) (45508 bytes)
+- Ch 11: [Chapter 11: 影响与非正式权力：员工版的"权力"](ch11.md) (54576 bytes)
+- Ch 12: [Chapter 12: 学习与刻意练习：构建你的学习投资组合](ch12.md) (52882 bytes)
+- Ch 13: [Chapter 13: 中西管理实践对照 I：反馈、心理安全、敢说"不"](ch13.md) (46628 bytes)
+- Ch 14: [Chapter 14: 中西管理实践对照 II：影响、关系投资、向上沟通、谈判](ch14.md) (30885 bytes)
+- Ch 15: [Chapter 15: 早期职业的关键决定](ch15.md) (58970 bytes)
+- Ch 16: [Chapter 16: 员工的投资组合](ch16.md) (66837 bytes)

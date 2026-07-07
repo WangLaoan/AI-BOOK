@@ -1,0 +1,17 @@
+# ielts-reading-zh
+
+- Ch 0: [你大概率经历过这样的场景：单词背了一摞，平时也能看懂英文热搜，可一坐进雅思考场翻开 Reading，就开始一个字一个字地啃，遇到生词停下来翻译，读到一半往回看确认主语，等回过神，一篇文章的时间已经过去大半，题却没做几道。判断题部分尤其崩溃：明明那句话读懂了，却在 True、False、Not Given 之间反复横跳，对完答案错一大半。](ch0.md) (3729 bytes)
+- Ch 1: [Chapter 1: 为什么"单词都认识却做不完又错得多"](ch1.md) (18188 bytes)
+- Ch 2: [Chapter 2: 通用引擎 I·扫读、略读与定位](ch2.md) (17511 bytes)
+- Ch 3: [Chapter 3: 通用引擎 II·同义替换——答案的底层逻辑](ch3.md) (19221 bytes)
+- Ch 4: [Chapter 4: 通用引擎 III·拆长难句抓主干、上下文猜词与指代回溯](ch4.md) (19387 bytes)
+- Ch 5: [Chapter 5: 判断题三分法·True / False / Not Given](ch5.md) (21065 bytes)
+- Ch 6: [Chapter 6: 标题匹配 Matching Headings](ch6.md) (20889 bytes)
+- Ch 7: [Chapter 7: 段落信息匹配与特征匹配（Matching Information / Features）](ch7.md) (18867 bytes)
+- Ch 8: [Chapter 8: 填空题·摘要、句子、表格、流程图、图示标注与拼写词数](ch8.md) (19813 bytes)
+- Ch 9: [Chapter 9: 选择题、句尾配对与简答题](ch9.md) (18879 bytes)
+- Ch 10: [Chapter 10: 时间管理与做题顺序](ch10.md) (16855 bytes)
+- Ch 11: [Chapter 11: 学术类 vs 培训类——篇目与策略差异](ch11.md) (16019 bytes)
+- Ch 12: [Chapter 12: 题材图式与高频词块](ch12.md) (17647 bytes)
+- Ch 13: [Chapter 13: 把三篇走完·整篇实战演示](ch13.md) (19687 bytes)
+- Ch 14: [Chapter 14: 自检、"中式读法"门诊与持续提升](ch14.md) (20761 bytes)

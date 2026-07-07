@@ -1,0 +1,17 @@
+# exercise-en
+
+- Ch 0: [This is a book about what your body is for, what it requires, and what seventy years of research have settled about how to give it what it needs.](ch0.md) (9756 bytes)
+- Ch 1: [Chapter 1: The Bus Conductors and the Sedentary Disease](ch1.md) (58356 bytes)
+- Ch 2: [Chapter 2: The Cardiovascular System — Why Movement Saves Hearts](ch2.md) (61126 bytes)
+- Ch 3: [Chapter 3: Skeletal Muscle and the Aging Body](ch3.md) (71863 bytes)
+- Ch 4: [Chapter 4: Myokines — Muscle as an Endocrine Organ](ch4.md) (76789 bytes)
+- Ch 5: [Chapter 5: Exercise and the Brain — Cognition, Mood, and Long-Term Protection](ch5.md) (80828 bytes)
+- Ch 6: [Chapter 6: Exercise and Metabolism — The Muscle as Glucose Sponge](ch6.md) (78284 bytes)
+- Ch 7: [Chapter 7: Exercise, Bones, and the Aging Skeleton](ch7.md) (82048 bytes)
+- Ch 8: [Chapter 8: Exercise and the Immune System](ch8.md) (90407 bytes)
+- Ch 9: [Chapter 9: The Minimum Effective Dose — and the Plateau of Benefit](ch9.md) (92236 bytes)
+- Ch 10: [Chapter 10: Special Populations — The Generic Advice Doesn't Fit Everyone](ch10.md) (112030 bytes)
+- Ch 11: [Chapter 11: Movement vs. Exercise — and the Sedentary Death Pathway](ch11.md) (91051 bytes)
+- Ch 12: [Chapter 12: Building a Sustainable Practice — Less Is More, Forever](ch12.md) (103227 bytes)
+- Ch 13: [Chapter 13: Movement Across the Lifespan](ch13.md) (106308 bytes)
+- Ch 14: [Chapter 14: The Movement-Friendly Life — and a Society That Lets You Move](ch14.md) (117216 bytes)

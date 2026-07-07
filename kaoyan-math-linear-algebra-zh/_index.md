@@ -1,0 +1,18 @@
+# kaoyan-math-linear-algebra-zh
+
+- Ch 0: [线性代数研究的不是矩阵计算，而是**向量空间与线性变换**。矩阵只是这件事的一种方便的语言。](ch0.md) (3878 bytes)
+- Ch 1: [Chapter 1: 从二元到 n 元（高斯消元法的力量）](ch1.md) (249 bytes)
+- Ch 2: [Chapter 2: 矩阵：数据与变换的双重面孔](ch2.md) (600 bytes)
+- Ch 3: [Chapter 3: 矩阵乘法：变换的复合](ch3.md) (2197 bytes)
+- Ch 4: [Chapter 4: 矩阵的逆与初等变换](ch4.md) (735 bytes)
+- Ch 5: [Chapter 5: 分块矩阵](ch5.md) (2263 bytes)
+- Ch 6: [Chapter 6: 行列式：从几何看](ch6.md) (1962 bytes)
+- Ch 7: [Chapter 7: 行列式的工具箱与 Cramer 法则](ch7.md) (1636 bytes)
+- Ch 8: [Chapter 8: 向量与向量组的线性相关性](ch8.md) (1362 bytes)
+- Ch 9: [Chapter 9: 向量组的秩与矩阵的秩（X 光视角）](ch9.md) (1423 bytes)
+- Ch 10: [Chapter 10: 向量空间结构（基、维数、坐标）](ch10.md) (12249 bytes)
+- Ch 11: [Chapter 11: 线性方程组解的结构（用 rank 统一一切）](ch11.md) (2281 bytes)
+- Ch 12: [Chapter 12: 内积、Schmidt 正交化、正交矩阵](ch12.md) (744 bytes)
+- Ch 13: [Chapter 13: 特征值与特征向量](ch13.md) (556 bytes)
+- Ch 14: [Chapter 14: 矩阵的相似与对角化](ch14.md) (553 bytes)
+- Ch 15: [Chapter 15: 实对称矩阵、二次型与正定性](ch15.md) (459 bytes)

@@ -1,0 +1,17 @@
+# young-ceo-zh
+
+- Ch 0: [这是一本"想通了马上要用"的书。](ch0.md) (3188 bytes)
+- Ch 1: [Chapter 1: 序章 · 拨浪鼓响起：走进 AI 创世小镇](ch1.md) (12693 bytes)
+- Ch 2: [Chapter 2: 第一课 · 什么是需求](ch2.md) (11325 bytes)
+- Ch 3: [Chapter 3: 第二课 · 真需求三问](ch3.md) (12480 bytes)
+- Ch 4: [Chapter 4: 第三课 · 好方案三件事](ch4.md) (12056 bytes)
+- Ch 5: [Chapter 5: 第四课 · 先做一个最小的版本](ch5.md) (11880 bytes)
+- Ch 6: [Chapter 6: 第五课 · 产品是改出来的](ch6.md) (13357 bytes)
+- Ch 7: [Chapter 7: 第六课 · 失败了可以重来](ch7.md) (14322 bytes)
+- Ch 8: [Chapter 8: 第七课 · 好东西也要让人看见](ch8.md) (13587 bytes)
+- Ch 9: [Chapter 9: 第八课 · 钱是怎么来的](ch9.md) (14885 bytes)
+- Ch 10: [Chapter 10: 第九课 · 赚到的钱不等于赚的钱](ch10.md) (12549 bytes)
+- Ch 11: [Chapter 11: 第十课 · 投资是什么](ch11.md) (14460 bytes)
+- Ch 12: [Chapter 12: 第十一课 · 一个公司值多少钱](ch12.md) (14322 bytes)
+- Ch 13: [Chapter 13: 第十二课 · 价值是市场说了算](ch13.md) (15610 bytes)
+- Ch 14: [Chapter 14: 收官章 · 开市这天，把拨浪鼓带回家](ch14.md) (15938 bytes)

@@ -1,0 +1,16 @@
+# ielts-writing-zh
+
+- Ch 0: [每年都有大量中国考生，背了好几套作文模板走进雅思考场，写作分却始终卡在 5.5 到 6。他们不缺词汇，不缺语法，甚至不缺努力，缺的是对一件事的理解：**雅思写作到底在量什么。**](ch0.md) (3887 bytes)
+- Ch 1: [Chapter 1: 雅思写作的真相：四项评分与模板的边界](ch1.md) (17381 bytes)
+- Ch 2: [Chapter 2: Task 1 学术 I：总览句 overview——评分最看重的一招](ch2.md) (15072 bytes)
+- Ch 3: [Chapter 3: Task 1 学术 II：趋势、对比、占比、约数的描述语言](ch3.md) (17852 bytes)
+- Ch 4: [Chapter 4: Task 1 学术 III：流程图、地图、多图与"不加观点"](ch4.md) (12592 bytes)
+- Ch 5: [Chapter 5: Task 1 培训类：书信（formal / semi-formal / informal）](ch5.md) (14162 bytes)
+- Ch 6: [Chapter 6: Task 2 I：审题与四种题型](ch6.md) (17337 bytes)
+- Ch 7: [Chapter 7: Task 2 II：结构与连贯（CC）](ch7.md) (16993 bytes)
+- Ch 8: [Chapter 8: Task 2 III：论证、让步反驳与不套模板](ch8.md) (17437 bytes)
+- Ch 9: [Chapter 9: Task 2 IV：语言（LR + GRA）与去中式](ch9.md) (9587 bytes)
+- Ch 10: [Chapter 10: 临场：时间、字数与检查](ch10.md) (15472 bytes)
+- Ch 11: [Chapter 11: 把两个 Task 写完](ch11.md) (17513 bytes)
+- Ch 12: [Chapter 12: 写作"套路病/中式病"门诊](ch12.md) (15802 bytes)
+- Ch 13: [Chapter 13: 自检与持续提升](ch13.md) (16476 bytes)

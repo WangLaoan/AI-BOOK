@@ -1,0 +1,18 @@
+# cet-listening-zh
+
+- Ch 0: [你大概有过这样的时刻：四六级听力放完，你对着卷子发愣，明明每个单词都认识，可那一句话从耳边滑过去的时候，你一个词都没抓住。对完答案才发现，录音里说的不过是一句你早就会的英语。](ch0.md) (3672 bytes)
+- Ch 1: [Chapter 1: 为什么"每个词都认识、却一句没听出来"](ch1.md) (23115 bytes)
+- Ch 2: [Chapter 2: 解码层 I：连读与失爆——词界是怎么被焊掉的](ch2.md) (32685 bytes)
+- Ch 3: [Chapter 3: 解码层 II：弱读与缩读——虚词为什么"消失"了](ch3.md) (36615 bytes)
+- Ch 4: [Chapter 4: 解码层 III：同化、句重音与语调——信息藏在重音和调子里](ch4.md) (37279 bytes)
+- Ch 5: [Chapter 5: 应试核心 I：预读选项→预判（看得见的选项是你最大的优势）](ch5.md) (40327 bytes)
+- Ch 6: [Chapter 6: 应试核心 II：同义替换 paraphrase（CET 听力的第一解题逻辑）](ch6.md) (45853 bytes)
+- Ch 7: [Chapter 7: 应试核心 III：信号词与路标——考点在哪里亮灯](ch7.md) (41788 bytes)
+- Ch 8: [Chapter 8: 应试核心 IV：数字、时间、地点与计算陷阱](ch8.md) (17548 bytes)
+- Ch 9: [Chapter 9: 题型 I：短篇新闻（四级）/ 讲座讲话（六级）](ch9.md) (34517 bytes)
+- Ch 10: [Chapter 10: 题型 II：长对话](ch10.md) (42545 bytes)
+- Ch 11: [Chapter 11: 题型 III：听力篇章 / 短文理解](ch11.md) (46465 bytes)
+- Ch 12: [Chapter 12: 场景图式与高频词：用背景知识补听力](ch12.md) (34724 bytes)
+- Ch 13: [Chapter 13: 临场——节奏、记号、蒙猜与心态](ch13.md) (37563 bytes)
+- Ch 14: [Chapter 14: 把一套听力题走完（transcript 全流程）](ch14.md) (64595 bytes)
+- Ch 15: [Chapter 15: 自检、"中式听音"门诊与持续提升](ch15.md) (38557 bytes)

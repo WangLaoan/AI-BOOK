@@ -1,0 +1,17 @@
+# math-survival-junior-zh
+
+- Ch 1: [Chapter 1: 一个装着苹果的箱子](ch1.md) (1906 bytes)
+- Ch 2: [Chapter 2: 天平会说话](ch2.md) (254 bytes)
+- Ch 3: [Chapter 3: 方向的翻转](ch3.md) (2737 bytes)
+- Ch 4: [Chapter 4: 零下八度的早晨](ch4.md) (3691 bytes)
+- Ch 5: [Chapter 5: 负负为什么得正](ch5.md) (662 bytes)
+- Ch 6: [Chapter 6: 天平是怎么解方程的](ch6.md) (2277 bytes)
+- Ch 7: [Chapter 7: 列方程比解方程更难](ch7.md) (3047 bytes)
+- Ch 8: [Chapter 8: 方程也会"拒绝回答"](ch8.md) (1029 bytes)
+- Ch 9: [Chapter 9: 公式是压缩的知识](ch9.md) (859 bytes)
+- Ch 10: [Chapter 10：字母是证明的武器 —— 从验证到证明](ch10.md) (3299 bytes)
+- Ch 11: [Chapter 11：当一个量随另一个量变化 —— 比例与函数的第一眼](ch11.md) (1347 bytes)
+- Ch 12: [Chapter 12：苹果和橘子不能直接相加 —— 整式的加减](ch12.md) (1817 bytes)
+- Ch 13: [Chapter 13：$(a+b)^2$](ch13.md) (569 bytes)
+- Ch 14: [Chapter 14：把式子拼回乘积 —— 因式分解与它的钥匙](ch14.md) (263 bytes)
+- Ch 15: [Chapter 15：回到天平 —— 代数直觉的回顾与远望](ch15.md) (17733 bytes)
